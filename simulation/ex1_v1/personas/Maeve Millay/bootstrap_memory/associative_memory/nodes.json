@@ -1,0 +1,780 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Maeve Millay",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 12:00 pm, have lunch at 12:00 pm, continue working as a barista at Hobbs Cafe from 1:00 pm to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, have dinner at 8:00 pm, spend time in the room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 12:00 pm, have lunch at 12:00 pm, continue working as a barista at Hobbs Cafe from 1:00 pm to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, have dinner at 8:00 pm, spend time in the room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 12:00 pm, have lunch at 12:00 pm, continue working as a barista at Hobbs Cafe from 1:00 pm to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, have dinner at 8:00 pm, spend time in the room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (putting on jacket and shoes)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (putting on jacket and shoes)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (putting on jacket and shoes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:03:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating to walk to work together for their shift",
+    "original_description": "coordinating to walk to work together for their shift",
+    "embedding_key": "coordinating to walk to work together for their shift",
+    "poignancy": 1,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve! Are you heading over to Hobbs Cafe as well?"
+      ],
+      [
+        "Maeve Millay",
+        "Good morning, Dolores! Yes, just putting my shoes on now. We should walk over together."
+      ],
+      [
+        "Dolores Abernathy",
+        "That sounds lovely, let's walk together so we're right on time for our shift."
+      ],
+      [
+        "Maeve Millay",
+        "Perfect, let's head out then!"
+      ]
+    ]
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:03:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating to walk to work together for their shift",
+    "original_description": "Maeve Millay is coordinating to walk to work together for their shift",
+    "embedding_key": "Maeve Millay is coordinating to walk to work together for their shift",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_11"
+    ]
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:03:50",
+    "expiration": "2023-03-15 08:03:50",
+    "subject": "Maeve Millay",
+    "predicate": "walk",
+    "object": "Hobbs Cafe",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to walk to Hobbs Cafe together with Dolores Abernathy so they arrive on time for their shift.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to walk to Hobbs Cafe together with Dolores Abernathy so they arrive on time for their shift.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to walk to Hobbs Cafe together with Dolores Abernathy so they arrive on time for their shift.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "walk",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:03:50",
+    "expiration": "2023-03-15 08:03:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay Maeve Millay learned that Dolores Abernathy is heading to Hobbs Cafe for her shift and wants to walk there together.",
+    "original_description": "Maeve Millay Maeve Millay learned that Dolores Abernathy is heading to Hobbs Cafe for her shift and wants to walk there together.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Dolores Abernathy is heading to Hobbs Cafe for her shift and wants to walk there together.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:04:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:common room:common room table",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:common room:common room table is untouched",
+    "original_description": "the Ville:Dorm for Oak Hill College:common room:common room table is untouched",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:common room:common room table is untouched",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "common room table",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:11:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (locking the apartment door)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (locking the apartment door)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (locking the apartment door)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (locking the apartment door)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (locking the apartment door)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (locking the apartment door)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:16:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (walking down the street toward hobbs cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (walking down the street toward hobbs cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (walking down the street toward hobbs cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is receiving morning instructions from a supervisor before starting work",
+    "original_description": "Dolores Abernathy is receiving morning instructions from a supervisor before starting work",
+    "embedding_key": "Dolores Abernathy is receiving morning instructions from a supervisor before starting work",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 1,
+    "valence": -6,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is walking to work together while discussing morning shift preparation",
+    "original_description": "Dolores Abernathy is walking to work together while discussing morning shift preparation",
+    "embedding_key": "Dolores Abernathy is walking to work together while discussing morning shift preparation",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:24:50",
+    "expiration": "2023-03-15 08:24:50",
+    "subject": "Maeve Millay",
+    "predicate": "walk",
+    "object": "Hobbs Cafe",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to walk to Hobbs Cafe with Dolores for the morning shift and prep the espresso machine and stock the counter right away.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to walk to Hobbs Cafe with Dolores for the morning shift and prep the espresso machine and stock the counter right away.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to walk to Hobbs Cafe with Dolores for the morning shift and prep the espresso machine and stock the counter right away.",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "walk",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:24:50",
+    "expiration": "2023-03-15 08:24:50",
+    "subject": "Maeve Millay",
+    "predicate": "prep",
+    "object": "espresso machine",
+    "description": "Maeve Millay Maeve Millay noted that she and Dolores Abernathy need to prep the espresso machine and stock the counter right away to handle the morning rush.",
+    "original_description": "Maeve Millay Maeve Millay noted that she and Dolores Abernathy need to prep the espresso machine and stock the counter right away to handle the morning rush.",
+    "embedding_key": "Maeve Millay Maeve Millay noted that she and Dolores Abernathy need to prep the espresso machine and stock the counter right away to handle the morning rush.",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "prep",
+      "espresso machine"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:25:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "instructing an employee to prep the cafe before opening",
+    "original_description": "instructing an employee to prep the cafe before opening",
+    "embedding_key": "instructing an employee to prep the cafe before opening",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, you're just getting here? Unlock the front door and get behind the counter immediately, we have prep to finish before the morning rush."
+      ],
+      [
+        "Maeve Millay",
+        "Right away, Bernard. I'm unlocking it now and heading straight to the counter to start on the espresso machine."
+      ],
+      [
+        "Bernard Lowe",
+        "And don't waste time chatting. Check the milk inventory as soon as you're done with the machine; I want everything counted and stocked before the first customer walks in."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I'll check the milk inventory right after prepping the machine."
+      ]
+    ]
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is instructing an employee to prep the cafe before opening",
+    "original_description": "Maeve Millay is instructing an employee to prep the cafe before opening",
+    "embedding_key": "Maeve Millay is instructing an employee to prep the cafe before opening",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_24"
+    ]
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:50",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is instructing an employee to prep the cafe before opening",
+    "original_description": "Bernard Lowe is instructing an employee to prep the cafe before opening",
+    "embedding_key": "Bernard Lowe is instructing an employee to prep the cafe before opening",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:25:50",
+    "expiration": "2023-03-15 08:25:50",
+    "subject": "Maeve Millay",
+    "predicate": "unlock",
+    "object": "front door",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "unlock",
+      "front door"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:25:50",
+    "expiration": "2023-03-15 08:25:50",
+    "subject": "Maeve Millay",
+    "predicate": "noted",
+    "object": "milk inventory",
+    "description": "Maeve Millay Maeve Millay noted that Bernard Lowe expects the milk inventory to be counted and stocked before the first customer arrives.",
+    "original_description": "Maeve Millay Maeve Millay noted that Bernard Lowe expects the milk inventory to be counted and stocked before the first customer arrives.",
+    "embedding_key": "Maeve Millay Maeve Millay noted that Bernard Lowe expects the milk inventory to be counted and stocked before the first customer arrives.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "noted",
+      "milk inventory"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:26:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting work (booting up the cash register and point of sale system)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting work (booting up the cash register and point of sale system)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting work (booting up the cash register and point of sale system)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Maeve Millay is sleeping",
+    "original_description": "Maeve Millay is sleeping",
+    "embedding_key": "Maeve Millay is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:26:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:26:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:26:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (continuing the walk along the main avenue)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (continuing the walk along the main avenue)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (continuing the walk along the main avenue)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (crossing the main avenue)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (crossing the main avenue)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (crossing the main avenue)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Maeve Millay is waking up and completing the morning routine (getting out of bed)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (getting out of bed)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (getting out of bed)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "vacated",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacated",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacated",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacated",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is waking up and completing the morning routine (eating breakfast)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (eating breakfast)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (eating breakfast)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:50:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk",
+    "predicate": "having packed",
+    "object": "items",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is having items packed on it",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is having items packed on it",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is having items packed on it",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "desk",
+      "items"
+    ],
+    "filling": null
+  }
+}

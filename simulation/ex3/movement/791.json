@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "managing the cafe, monitoring baristas, and handling operations (unlocking the cafe front door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to prep the coffee shop counter before a manager inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! We better get everything set up quickly before Bernard comes in and starts checking on the register."
+        ],
+        [
+          "Maeve Millay",
+          "Morning! You're right, let's hurry and finish getting the counter ready before he notices anything out of place."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the extra napkins and stock the cups by the espresso machine right now."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take care of wiping down the pastry display and check the specials board. Let's move fast!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to prep the coffee shop counter before a manager inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! We better get everything set up quickly before Bernard comes in and starts checking on the register."
+        ],
+        [
+          "Maeve Millay",
+          "Morning! You're right, let's hurry and finish getting the counter ready before he notices anything out of place."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the extra napkins and stock the cups by the espresso machine right now."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take care of wiping down the pastry display and check the specials board. Let's move fast!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:10:50"
+  }
+}

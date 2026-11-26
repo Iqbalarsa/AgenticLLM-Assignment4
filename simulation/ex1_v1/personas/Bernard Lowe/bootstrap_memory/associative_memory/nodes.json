@@ -1,0 +1,730 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Bernard Lowe",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 7:00 am, open Hobbs Cafe and start work at 8:00 am, manage cafe operations and monitor employees Dolores and Maeve from 9:00 am to 12:00 pm, handle midday cafe operations and scold employees from 1:00 pm to 3:00 pm, close Hobbs Cafe and finish work at 4:00 pm, walk home from the cafe from 4:00 pm to 5:00 pm, relax and brood at home from 5:00 pm to 8:00 pm, eat dinner at 8:00 pm, unwind and prepare for bed from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 7:00 am, open Hobbs Cafe and start work at 8:00 am, manage cafe operations and monitor employees Dolores and Maeve from 9:00 am to 12:00 pm, handle midday cafe operations and scold employees from 1:00 pm to 3:00 pm, close Hobbs Cafe and finish work at 4:00 pm, walk home from the cafe from 4:00 pm to 5:00 pm, relax and brood at home from 5:00 pm to 8:00 pm, eat dinner at 8:00 pm, unwind and prepare for bed from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 7:00 am, open Hobbs Cafe and start work at 8:00 am, manage cafe operations and monitor employees Dolores and Maeve from 9:00 am to 12:00 pm, handle midday cafe operations and scold employees from 1:00 pm to 3:00 pm, close Hobbs Cafe and finish work at 4:00 pm, walk home from the cafe from 4:00 pm to 5:00 pm, relax and brood at home from 5:00 pm to 8:00 pm, eat dinner at 8:00 pm, unwind and prepare for bed from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:50:30",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:toilet",
+    "predicate": "flushed",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:toilet is flushed",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:toilet is flushed",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:toilet is flushed",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toilet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting work (walking up to the cafe entrance)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting work (walking up to the cafe entrance)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting work (walking up to the cafe entrance)",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:01:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessed",
+    "object": "cafe counter",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is about to be accessed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is about to be accessed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is about to be accessed",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "cafe counter"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:05:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "preparing",
+    "object": "opening",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "opening"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:10:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:15:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is illuminated",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is illuminated",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:20:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:24:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "receiving morning instructions from a supervisor before starting work",
+    "original_description": "receiving morning instructions from a supervisor before starting work",
+    "embedding_key": "receiving morning instructions from a supervisor before starting work",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Good morning, Bernard. I am here for my shift."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. You're on time for once. Get behind the counter and make sure everything is prepped before the first customers arrive."
+      ],
+      [
+        "Dolores Abernathy",
+        "Right away, Bernard. I'll get everything set up immediately."
+      ]
+    ]
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is receiving morning instructions from a supervisor before starting work",
+    "original_description": "Bernard Lowe is receiving morning instructions from a supervisor before starting work",
+    "embedding_key": "Bernard Lowe is receiving morning instructions from a supervisor before starting work",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_17"
+    ]
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is receiving morning instructions from a supervisor before starting work",
+    "original_description": "Dolores Abernathy is receiving morning instructions from a supervisor before starting work",
+    "embedding_key": "Dolores Abernathy is receiving morning instructions from a supervisor before starting work",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Bernard Lowe is sleeping",
+    "original_description": "Bernard Lowe is sleeping",
+    "embedding_key": "Bernard Lowe is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is walking to work together while discussing morning shift preparation",
+    "original_description": "Dolores Abernathy is walking to work together while discussing morning shift preparation",
+    "embedding_key": "Dolores Abernathy is walking to work together while discussing morning shift preparation",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting work (checking the thermostat and adjusting temperature)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting work (checking the thermostat and adjusting temperature)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting work (checking the thermostat and adjusting temperature)",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:25:40",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "instructing an employee to prep the cafe before opening",
+    "original_description": "instructing an employee to prep the cafe before opening",
+    "embedding_key": "instructing an employee to prep the cafe before opening",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, you're just getting here? Unlock the front door and get behind the counter immediately, we have prep to finish before the morning rush."
+      ],
+      [
+        "Maeve Millay",
+        "Right away, Bernard. I'm unlocking it now and heading straight to the counter to start on the espresso machine."
+      ],
+      [
+        "Bernard Lowe",
+        "And don't waste time chatting. Check the milk inventory as soon as you're done with the machine; I want everything counted and stocked before the first customer walks in."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I'll check the milk inventory right after prepping the machine."
+      ]
+    ]
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:40",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is instructing an employee to prep the cafe before opening",
+    "original_description": "Bernard Lowe is instructing an employee to prep the cafe before opening",
+    "embedding_key": "Bernard Lowe is instructing an employee to prep the cafe before opening",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_24"
+    ]
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (walking down the street toward hobbs cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (walking down the street toward hobbs cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and starting the shift (walking down the street toward hobbs cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is instructing an employee to prep the cafe before opening",
+    "original_description": "Maeve Millay is instructing an employee to prep the cafe before opening",
+    "embedding_key": "Maeve Millay is instructing an employee to prep the cafe before opening",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:25:50",
+    "expiration": "2023-03-15 08:25:50",
+    "subject": "Bernard Lowe",
+    "predicate": "needs to remember",
+    "object": "Maeve Millay unlocking the front door, preparing the espresso machine, and checking the milk inventory before the morning rush",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve Millay is unlocking the front door, preparing the espresso machine, and checking the milk inventory before the morning rush.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve Millay is unlocking the front door, preparing the espresso machine, and checking the milk inventory before the morning rush.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve Millay is unlocking the front door, preparing the espresso machine, and checking the milk inventory before the morning rush.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "needs to remember",
+      "maeve millay unlocking the front door, preparing the espresso machine, and checking the milk inventory before the morning rush"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:25:50",
+    "expiration": "2023-03-15 08:25:50",
+    "subject": "Bernard Lowe",
+    "predicate": "observed",
+    "object": "Maeve quickly understood her instructions to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush",
+    "description": "Bernard Lowe Bernard Lowe observed that Maeve quickly understood her instructions to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush.",
+    "original_description": "Bernard Lowe Bernard Lowe observed that Maeve quickly understood her instructions to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush.",
+    "embedding_key": "Bernard Lowe Bernard Lowe observed that Maeve quickly understood her instructions to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "observed",
+      "maeve quickly understood her instructions to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "poignancy": 0,
+    "valence": -6,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:26:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is operational",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:26:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (walking down the residential street)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:31:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "occupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is occupied",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:31:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting work (counting the cash drawer float)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting work (counting the cash drawer float)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting work (counting the cash drawer float)",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Bernard Lowe is waking up and completing the morning routine (getting out of bed)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (getting out of bed)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (getting out of bed)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is unoccupied",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is unoccupied",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is unoccupied",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:07:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is idle",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is idle",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "shower",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "is",
+    "object": "use",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is in use",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is in use",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is in use",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "shower",
+      "use"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "running",
+    "object": "water",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is running water",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is running water",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is running water",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "bathroom sink",
+      "water"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "is in",
+    "object": "use",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bathroom sink",
+      "use"
+    ],
+    "filling": null
+  }
+}

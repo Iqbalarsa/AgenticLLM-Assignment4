@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🔓",
+      "description": "opening Hobbs Cafe and starting work (disarming the security system) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        117,
+        51
+      ],
+      "pronunciato": "☕️🚶",
+      "description": "walking to Hobbs Cafe and starting the shift (locking the apartment door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        125,
+        50
+      ],
+      "pronunciato": "🚶‍♂️🚪",
+      "description": "walking to Hobbs Cafe (locking the apartment door) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:12:40"
+  }
+}

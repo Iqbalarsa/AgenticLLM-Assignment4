@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing the cafe, monitoring baristas, and handling operations (inspecting the kitchen cleanliness) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "working frantically in a coffee shop to keep up with a rush and avoid a manager's anger @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, we have to move faster, if Bernard sees us slowing down even for a second he'll be furious!"
+        ],
+        [
+          "Dolores Abernathy",
+          "You're right, let's keep moving—grab those cups while I finish steaming this milk before he notices."
+        ],
+        [
+          "Maeve Millay",
+          "Got them! Just keep your eyes on the timer, we cannot afford a single delay today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching it closely, just make sure the espresso shots don't pull too long."
+        ],
+        [
+          "Maeve Millay",
+          "They're running right on time, keep the steam wand moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've got it, wiping the nozzle down now so everything is ready for the next rush."
+        ],
+        [
+          "Maeve Millay",
+          "Good, keep that speed up and check the register line—more customers are walking in right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I see them, I'm ringing up the next order right now—just keep pulling those shots so we don't fall behind!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, shots are pouring fast—just don't let up or Bernard will have our heads!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm handling it, just keep them coming!"
+        ],
+        [
+          "Maeve Millay",
+          "Orders are flying out, keep the cups moving and don't look back!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm keeping the pace, just keep those lattes coming and we'll make it through the morning!"
+        ],
+        [
+          "Maeve Millay",
+          "They're coming! Just keep those hands moving, we can't afford a single second of slack!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not stopping, handing you the next batch of tickets right now!"
+        ],
+        [
+          "Maeve Millay",
+          "Got them! Keep sliding those tickets over, we need to stay ahead of the rush!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Tickets coming your way right now, let's keep this rhythm going!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "working frantically in a coffee shop to keep up with a rush and avoid a manager's anger @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, we have to move faster, if Bernard sees us slowing down even for a second he'll be furious!"
+        ],
+        [
+          "Dolores Abernathy",
+          "You're right, let's keep moving—grab those cups while I finish steaming this milk before he notices."
+        ],
+        [
+          "Maeve Millay",
+          "Got them! Just keep your eyes on the timer, we cannot afford a single delay today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm watching it closely, just make sure the espresso shots don't pull too long."
+        ],
+        [
+          "Maeve Millay",
+          "They're running right on time, keep the steam wand moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've got it, wiping the nozzle down now so everything is ready for the next rush."
+        ],
+        [
+          "Maeve Millay",
+          "Good, keep that speed up and check the register line—more customers are walking in right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I see them, I'm ringing up the next order right now—just keep pulling those shots so we don't fall behind!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, shots are pouring fast—just don't let up or Bernard will have our heads!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm handling it, just keep them coming!"
+        ],
+        [
+          "Maeve Millay",
+          "Orders are flying out, keep the cups moving and don't look back!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm keeping the pace, just keep those lattes coming and we'll make it through the morning!"
+        ],
+        [
+          "Maeve Millay",
+          "They're coming! Just keep those hands moving, we can't afford a single second of slack!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not stopping, handing you the next batch of tickets right now!"
+        ],
+        [
+          "Maeve Millay",
+          "Got them! Keep sliding those tickets over, we need to stay ahead of the rush!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Tickets coming your way right now, let's keep this rhythm going!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:46:40"
+  }
+}

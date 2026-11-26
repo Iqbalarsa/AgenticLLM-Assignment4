@@ -1,0 +1,47 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs cafe (walking down the residential street) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciato": "☕️",
+      "description": "walking to Hobbs Cafe and preparing for the shift (walking the path to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to the cafe together to open on time and avoid trouble @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Are you heading over to the cafe as well?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Yes, I am heading there now. We should hurry so we are ready before opening."
+        ],
+        [
+          "Maeve Millay",
+          "You're right, let's pick up the pace so Bernard doesn't give us any trouble. See you inside!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:19:10"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying an employee to arrive and begin morning prep work @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I am on my way to the cafe now to open up."
+        ],
+        [
+          "Bernard Lowe",
+          "Well, stop dawdling and pick up the pace, Maeve. We have a lot of prep to get done before eight, and I don't want any excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I am walking as fast as I can. I will be there shortly."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And make sure you check the espresso machine pressure the moment you walk through that door instead of standing around wasting time."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🚶",
+      "description": "walking to Hobbs Cafe and starting the morning shift (walking down the street toward Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        31
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying an employee to arrive and begin morning prep work @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I am on my way to the cafe now to open up."
+        ],
+        [
+          "Bernard Lowe",
+          "Well, stop dawdling and pick up the pace, Maeve. We have a lot of prep to get done before eight, and I don't want any excuses."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I am walking as fast as I can. I will be there shortly."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And make sure you check the espresso machine pressure the moment you walk through that door instead of standing around wasting time."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:22:50"
+  }
+}

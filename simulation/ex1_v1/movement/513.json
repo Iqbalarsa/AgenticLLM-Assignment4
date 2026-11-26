@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "opening Hobbs Cafe and starting work (checking the thermostat and adjusting temperature) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        27
+      ],
+      "pronunciato": "💬",
+      "description": "walking to work together while discussing morning shift preparation @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores! Are you heading over to Hobbs Cafe for the morning shift too?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! Yes, I am. It's good that we're walking together so we can make sure we arrive on time."
+        ],
+        [
+          "Maeve Millay",
+          "Definitely. It's always nice to have some company on the way there. How are you feeling about the morning rush today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm a little nervous about the rush, but as long as we get everything prepped before the customers arrive, I think we'll be fine."
+        ],
+        [
+          "Maeve Millay",
+          "You're completely right. If we prep the espresso machine and stock the counter right away, we'll sail right through it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Let's hurry up and get inside, then. Bernard's already there and I don't want to keep him waiting."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        28
+      ],
+      "pronunciato": "💬",
+      "description": "walking to work together while discussing morning shift preparation @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores! Are you heading over to Hobbs Cafe for the morning shift too?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! Yes, I am. It's good that we're walking together so we can make sure we arrive on time."
+        ],
+        [
+          "Maeve Millay",
+          "Definitely. It's always nice to have some company on the way there. How are you feeling about the morning rush today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm a little nervous about the rush, but as long as we get everything prepped before the customers arrive, I think we'll be fine."
+        ],
+        [
+          "Maeve Millay",
+          "You're completely right. If we prep the espresso machine and stock the counter right away, we'll sail right through it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Let's hurry up and get inside, then. Bernard's already there and I don't want to keep him waiting."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:24:30"
+  }
+}

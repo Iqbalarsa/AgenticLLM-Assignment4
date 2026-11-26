@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        14
+      ],
+      "pronunciato": "🌅🛏️",
+      "description": "getting ready for the day and completing morning routine (waking up and getting out of bed) @ the Ville:Bernard Lowe's apartment:bathroom:shower",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        125,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Looks like we're both up early and getting ready for the day. Ready for another busy day at Hobbs Cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. Yes, another busy day ahead at Hobbs Cafe. I hope everything goes smoothly today."
+        ],
+        [
+          "Maeve Millay",
+          "I hope so too. I’m planning to keep things running smoothly and maybe sneak in a quick walk in Johnson Park after work. What about you? Any plans for after your shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "After work, I plan to head straight back to my room and spend some time reading. It helps me unwind after a long day. I hope your walk in Johnson Park is refreshing as always."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a perfect way to relax. Well, I better finish up here and get going. See you at the cafe later, Dolores. Have a good day!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        125,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Looks like we're both up early and getting ready for the day. Ready for another busy day at Hobbs Cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. Yes, another busy day ahead at Hobbs Cafe. I hope everything goes smoothly today."
+        ],
+        [
+          "Maeve Millay",
+          "I hope so too. I’m planning to keep things running smoothly and maybe sneak in a quick walk in Johnson Park after work. What about you? Any plans for after your shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "After work, I plan to head straight back to my room and spend some time reading. It helps me unwind after a long day. I hope your walk in Johnson Park is refreshing as always."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a perfect way to relax. Well, I better finish up here and get going. See you at the cafe later, Dolores. Have a good day!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:02:30"
+  }
+}

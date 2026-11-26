@@ -1,0 +1,25 @@
+{
+  "kw_strength_thought": {
+    "bernard lowe": 2,
+    "cafe being spotless and fully stocked with inventory checked before opening at 8am": 1,
+    "emphasized": 1,
+    "importance of having the espresso machine spotless and the inventory fully checked and restocked before opening to ensure the cafe runs smoothly without any complaints": 1,
+    "needs to remember": 1,
+    "plan": 1
+  },
+  "kw_strength_event": {
+    "bathroom sink": 1,
+    "bed": 1,
+    "bernard lowe": 6,
+    "breakfast": 1,
+    "cafe customer seating": 2,
+    "closet": 2,
+    "dolores abernathy": 1,
+    "hobbs cafe": 3,
+    "kitchen sink": 1,
+    "maeve millay": 3,
+    "morning routine": 1,
+    "none": 10,
+    "shower": 2
+  }
+}

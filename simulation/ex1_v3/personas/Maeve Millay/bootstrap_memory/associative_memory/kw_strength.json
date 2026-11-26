@@ -1,0 +1,30 @@
+{
+  "kw_strength_thought": {
+    "cafe": 1,
+    "espresso machine": 1,
+    "grab": 1,
+    "learned": 1,
+    "maeve millay": 4,
+    "plan": 1,
+    "prep": 1,
+    "sanitizing spray": 1,
+    "that bernard lowe is extremely impatient, demanding, and prone to threatening her job over minor delays at the cafe": 1,
+    "warm up": 1
+  },
+  "kw_strength_event": {
+    "bed": 2,
+    "behind the cafe counter": 1,
+    "bernard lowe": 8,
+    "cafe lights and equipment": 1,
+    "closet": 1,
+    "dolores abernathy": 8,
+    "espresso machine": 2,
+    "hobbs cafe": 10,
+    "kitchen sink": 1,
+    "maeve millay": 12,
+    "milk inventory": 1,
+    "morning routine": 1,
+    "none": 7,
+    "refrigerator": 1
+  }
+}

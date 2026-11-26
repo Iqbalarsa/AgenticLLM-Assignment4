@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harassing an employee about working faster @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just getting my apron on and starting to set up the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking! Get behind that counter and start working, you imbecile! You're already falling behind and I won't tolerate any more laziness!"
+        ],
+        [
+          "Maeve Millay",
+          "Right away, Bernard. I'm stepping behind the counter now to get everything prepped."
+        ],
+        [
+          "Bernard Lowe",
+          "Faster! I don't pay you to stand around looking nervous, I pay you to work! Get those orders moving immediately or you're done here!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm moving as fast as I can, Bernard! The equipment is ready and I'm taking the first order right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! And stop glancing around like you've never seen a coffee machine in your life! Keep those hands moving and make sure you don't mess up a single order, or you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard, focusing completely on the cups and the register now. Everything is under control."
+        ],
+        [
+          "Bernard Lowe",
+          "It better be! Don't you dare slack off for even a second, I'm watching every single move you make!"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm keeping my eyes right on the cups and working as quickly as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Good! Just keep your eyes glued to that register and don't slow down for a single second, or you'll hear from me again!"
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. Working as fast as I can, no pauses."
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Any hesitation and you'll be answering to me! Keep those orders flying!"
+        ],
+        [
+          "Maeve Millay",
+          "Orders are flying, Bernard, everything is moving as fast as possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me, show me! Keep those hands moving and make sure no one is kept waiting, or else!"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard! The cups are filled and the next customer is being served right this second."
+        ],
+        [
+          "Bernard Lowe",
+          "That's more like it! Now keep that pace up and don't let your attention wander for even a fraction of a second!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "working as a barista and serving customers at Hobbs Cafe (checking daily specials board) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harassing an employee about working faster @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just getting my apron on and starting to set up the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking! Get behind that counter and start working, you imbecile! You're already falling behind and I won't tolerate any more laziness!"
+        ],
+        [
+          "Maeve Millay",
+          "Right away, Bernard. I'm stepping behind the counter now to get everything prepped."
+        ],
+        [
+          "Bernard Lowe",
+          "Faster! I don't pay you to stand around looking nervous, I pay you to work! Get those orders moving immediately or you're done here!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm moving as fast as I can, Bernard! The equipment is ready and I'm taking the first order right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! And stop glancing around like you've never seen a coffee machine in your life! Keep those hands moving and make sure you don't mess up a single order, or you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard, focusing completely on the cups and the register now. Everything is under control."
+        ],
+        [
+          "Bernard Lowe",
+          "It better be! Don't you dare slack off for even a second, I'm watching every single move you make!"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'm keeping my eyes right on the cups and working as quickly as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Good! Just keep your eyes glued to that register and don't slow down for a single second, or you'll hear from me again!"
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard. Working as fast as I can, no pauses."
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Any hesitation and you'll be answering to me! Keep those orders flying!"
+        ],
+        [
+          "Maeve Millay",
+          "Orders are flying, Bernard, everything is moving as fast as possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me, show me! Keep those hands moving and make sure no one is kept waiting, or else!"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard! The cups are filled and the next customer is being served right this second."
+        ],
+        [
+          "Bernard Lowe",
+          "That's more like it! Now keep that pace up and don't let your attention wander for even a fraction of a second!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:09:00"
+  }
+}

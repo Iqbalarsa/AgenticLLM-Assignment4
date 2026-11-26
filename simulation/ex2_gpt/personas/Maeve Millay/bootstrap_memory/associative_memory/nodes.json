@@ -1,0 +1,1713 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Maeve Millay",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe at 8:00am, work at Hobbs Cafe from 8:00am to 4:00pm, walk in Johnson Park from 4:00pm to 6:00pm, relax in room from 6:00pm to 8:00pm, have dinner at 8:00pm, spend evening in room from 9:00pm to 11:00pm, go to bed at 11:00pm.",
+    "original_description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe at 8:00am, work at Hobbs Cafe from 8:00am to 4:00pm, walk in Johnson Park from 4:00pm to 6:00pm, relax in room from 6:00pm to 8:00pm, have dinner at 8:00pm, spend evening in room from 9:00pm to 11:00pm, go to bed at 11:00pm.",
+    "embedding_key": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe at 8:00am, work at Hobbs Cafe from 8:00am to 4:00pm, walk in Johnson Park from 4:00pm to 6:00pm, relax in room from 6:00pm to 8:00pm, have dinner at 8:00pm, spend evening in room from 9:00pm to 11:00pm, go to bed at 11:00pm.",
+    "poignancy": 3,
+    "valence": 5,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:02:50",
+    "expiration": "2023-03-15 07:02:50",
+    "subject": "Maeve Millay",
+    "predicate": "needs to remember",
+    "object": "Dolores Abernathy plans to go straight back to her room to read and unwind after their shift at Hobbs Cafe",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember that after their shift at Hobbs Cafe, Dolores Abernathy plans to go straight back to her room to read and unwind.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember that after their shift at Hobbs Cafe, Dolores Abernathy plans to go straight back to her room to read and unwind.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember that after their shift at Hobbs Cafe, Dolores Abernathy plans to go straight back to her room to read and unwind.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "needs to remember",
+      "dolores abernathy plans to go straight back to her room to read and unwind after their shift at hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:02:50",
+    "expiration": "2023-03-15 07:02:50",
+    "subject": "Maeve Millay",
+    "predicate": "found",
+    "object": "that Dolores Abernathy plans to unwind after work by spending time reading in her room",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy plans to unwind after work by spending time reading in her room.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy plans to unwind after work by spending time reading in her room.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy plans to unwind after work by spending time reading in her room.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "found",
+      "that dolores abernathy plans to unwind after work by spending time reading in her room"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:04:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+    "predicate": "is closed",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is closed",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is closed",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is closed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:21:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "toasting",
+    "object": "bread",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting bread",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting bread",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting bread",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "bread"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:21:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+    "predicate": "is open",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is open",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is open",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is open",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:21:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "breakfast ingredients",
+    "description": "Dolores Abernathy is waking up and preparing breakfast (preparing breakfast ingredients)",
+    "original_description": "Dolores Abernathy is waking up and preparing breakfast (preparing breakfast ingredients)",
+    "embedding_key": "Dolores Abernathy is waking up and preparing breakfast (preparing breakfast ingredients)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast ingredients"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:21:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is getting ready for the day and eating breakfast (preparing and eating breakfast)",
+    "original_description": "Maeve Millay is getting ready for the day and eating breakfast (preparing and eating breakfast)",
+    "embedding_key": "Maeve Millay is getting ready for the day and eating breakfast (preparing and eating breakfast)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:22:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "cooking",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is waking up and preparing breakfast (cooking breakfast)",
+    "original_description": "Dolores Abernathy is waking up and preparing breakfast (cooking breakfast)",
+    "embedding_key": "Dolores Abernathy is waking up and preparing breakfast (cooking breakfast)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:23:50",
+    "expiration": "2023-03-15 07:23:50",
+    "subject": "Maeve Millay",
+    "predicate": "needs to remember",
+    "object": "Dolores Abernathy plans to go straight back to her room to read and unwind",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember that after work, Dolores Abernathy plans to go straight back to her room to read and unwind.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember that after work, Dolores Abernathy plans to go straight back to her room to read and unwind.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember that after work, Dolores Abernathy plans to go straight back to her room to read and unwind.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "needs to remember",
+      "dolores abernathy plans to go straight back to her room to read and unwind"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:23:50",
+    "expiration": "2023-03-15 07:23:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "that Dolores Abernathy likes to unwind by reading a good book after her shift",
+    "description": "Maeve Millay Maeve Millay learned that Dolores Abernathy likes to unwind by reading a good book after her shift.",
+    "original_description": "Maeve Millay Maeve Millay learned that Dolores Abernathy likes to unwind by reading a good book after her shift.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Dolores Abernathy likes to unwind by reading a good book after her shift.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "that dolores abernathy likes to unwind by reading a good book after her shift"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Maeve Millay is sleeping",
+    "original_description": "Maeve Millay is sleeping",
+    "embedding_key": "Maeve Millay is sleeping",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:27:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk",
+    "predicate": "is occupied with",
+    "object": "breakfast items",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is occupied with breakfast items",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is occupied with breakfast items",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is occupied with breakfast items",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "desk",
+      "breakfast items"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:33:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "cleaning up",
+    "object": "breakfast dishes",
+    "description": "Maeve Millay is getting ready for the day and eating breakfast (cleaning up breakfast dishes)",
+    "original_description": "Maeve Millay is getting ready for the day and eating breakfast (cleaning up breakfast dishes)",
+    "embedding_key": "Maeve Millay is getting ready for the day and eating breakfast (cleaning up breakfast dishes)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "breakfast dishes"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:36:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "is filled with",
+    "object": "breakfast dishes",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is filled with breakfast dishes",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is filled with breakfast dishes",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is filled with breakfast dishes",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "kitchen sink",
+      "breakfast dishes"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:38:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "is idle",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:38:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "toasting",
+    "object": "bread",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting bread",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting bread",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is toasting bread",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "bread"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:43:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is waking up and preparing breakfast (eating breakfast)",
+    "original_description": "Dolores Abernathy is waking up and preparing breakfast (eating breakfast)",
+    "embedding_key": "Dolores Abernathy is waking up and preparing breakfast (eating breakfast)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:43:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "original_description": "discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "embedding_key": "discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "poignancy": 5,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Dolores. Looks like you're already having breakfast. Ready for another busy day at Hobbs Cafe?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve. Yes, I am. It's going to be another full day, but I'm ready. How about you?"
+      ],
+      [
+        "Maeve Millay",
+        "I'm ready too. Looking forward to getting through the shift together. After work, I plan to take a walk in Johnson Park to unwind. What about you?"
+      ],
+      [
+        "Dolores Abernathy",
+        "That sounds like a peaceful way to end the day, Maeve. After my shift, I plan to head straight back to my room and spend some time reading to unwind. Hopefully, that will help me relax after a busy day."
+      ],
+      [
+        "Maeve Millay",
+        "That sounds like a perfect way to relax. Maybe after my walk, we can catch up briefly before dinner? It’s nice to have something to look forward to after work."
+      ],
+      [
+        "Dolores Abernathy",
+        "That sounds lovely, Maeve. I’d like that. It’s always nice to have a little company, even if just for a short while. Let’s plan on catching up before dinner then."
+      ],
+      [
+        "Maeve Millay",
+        "Great! I'll see you then. Let's make the most of our day at the cafe and enjoy that little catch-up afterward."
+      ],
+      [
+        "Dolores Abernathy",
+        "Absolutely, Maeve. Let's focus on the day ahead and then enjoy our time together before dinner. See you later at the cafe!"
+      ]
+    ]
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:43:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "original_description": "Maeve Millay is discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "embedding_key": "Maeve Millay is discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_26"
+    ]
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:43:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "original_description": "Dolores Abernathy is discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "embedding_key": "Dolores Abernathy is discussing plans for a busy workday and coordinating a relaxing catch-up afterward",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:45:50",
+    "expiration": "2023-03-15 07:45:50",
+    "subject": "Maeve Millay",
+    "predicate": "catching up with",
+    "object": "Dolores Abernathy",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to catch up briefly with Dolores Abernathy before dinner after their shift at Hobbs Cafe.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to catch up briefly with Dolores Abernathy before dinner after their shift at Hobbs Cafe.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to catch up briefly with Dolores Abernathy before dinner after their shift at Hobbs Cafe.",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "catching up with",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:45:50",
+    "expiration": "2023-03-15 07:45:50",
+    "subject": "Maeve Millay",
+    "predicate": "found it noteworthy",
+    "object": "that Dolores Abernathy plans to relax by reading in her room after their shift at Hobbs Cafe",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy plans to relax by reading in her room after their shift at Hobbs Cafe.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy plans to relax by reading in her room after their shift at Hobbs Cafe.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy plans to relax by reading in her room after their shift at Hobbs Cafe.",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "found it noteworthy",
+      "that dolores abernathy plans to relax by reading in her room after their shift at hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:46:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is getting ready for the day and eating breakfast (getting dressed for work)",
+    "original_description": "Maeve Millay is getting ready for the day and eating breakfast (getting dressed for work)",
+    "embedding_key": "Maeve Millay is getting ready for the day and eating breakfast (getting dressed for work)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:54:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (putting on shoes)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (putting on shoes)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (putting on shoes)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "cleaning up",
+    "object": "breakfast dishes and kitchen",
+    "description": "Dolores Abernathy is waking up and preparing breakfast (cleaning up breakfast dishes and kitchen)",
+    "original_description": "Dolores Abernathy is waking up and preparing breakfast (cleaning up breakfast dishes and kitchen)",
+    "embedding_key": "Dolores Abernathy is waking up and preparing breakfast (cleaning up breakfast dishes and kitchen)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast dishes and kitchen"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "is filled with",
+    "object": "water and dishes",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is filled with water and dishes",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is filled with water and dishes",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is filled with water and dishes",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "kitchen sink",
+      "water and dishes"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "is idle",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:02:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "desk",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:07:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "unused",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:07:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (putting on shoes and jacket)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (putting on shoes and jacket)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (putting on shoes and jacket)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:07:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "discussing plans for a smooth workday and a brief catch-up after the shift",
+    "original_description": "discussing plans for a smooth workday and a brief catch-up after the shift",
+    "embedding_key": "discussing plans for a smooth workday and a brief catch-up after the shift",
+    "poignancy": 5,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Dolores! Looks like we're both heading to Hobbs Cafe. Ready for another busy day?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve! Yes, ready as ever. Let's make sure the cafe runs smoothly today."
+      ],
+      [
+        "Maeve Millay",
+        "Absolutely, Dolores. Let's keep an eye on the morning rush and support each other. After work, we can catch up briefly before you head to your room to read, if that still works for you."
+      ],
+      [
+        "Dolores Abernathy",
+        "That sounds like a good plan, Maeve. I'll see you after the shift for a quick catch-up before dinner. Let's have a productive day!"
+      ],
+      [
+        "Maeve Millay",
+        "Great, Dolores! I'll see you after work then. Have a good shift!"
+      ]
+    ]
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is getting ready for the day and eating breakfast (waking up and stretching)",
+    "original_description": "Maeve Millay is getting ready for the day and eating breakfast (waking up and stretching)",
+    "embedding_key": "Maeve Millay is getting ready for the day and eating breakfast (waking up and stretching)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:07:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is discussing plans for a smooth workday and a brief catch-up after the shift",
+    "original_description": "Maeve Millay is discussing plans for a smooth workday and a brief catch-up after the shift",
+    "embedding_key": "Maeve Millay is discussing plans for a smooth workday and a brief catch-up after the shift",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_39"
+    ]
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:07:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is discussing plans for a smooth workday and a brief catch-up after the shift",
+    "original_description": "Dolores Abernathy is discussing plans for a smooth workday and a brief catch-up after the shift",
+    "embedding_key": "Dolores Abernathy is discussing plans for a smooth workday and a brief catch-up after the shift",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:08:50",
+    "expiration": "2023-03-15 08:08:50",
+    "subject": "Maeve Millay",
+    "predicate": "catch up briefly with",
+    "object": "Dolores Abernathy",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to catch up briefly with Dolores Abernathy after their shift before Dolores heads to her room to read.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to catch up briefly with Dolores Abernathy after their shift before Dolores heads to her room to read.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to catch up briefly with Dolores Abernathy after their shift before Dolores heads to her room to read.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "catch up briefly with",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:08:50",
+    "expiration": "2023-03-15 08:08:50",
+    "subject": "Maeve Millay",
+    "predicate": "planned",
+    "object": "briefly catch up with Dolores Abernathy",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that she and Dolores Abernathy planned to catch up briefly after their shift before Dolores went to her room to read.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that she and Dolores Abernathy planned to catch up briefly after their shift before Dolores went to her room to read.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that she and Dolores Abernathy planned to catch up briefly after their shift before Dolores went to her room to read.",
+    "poignancy": 3,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "planned",
+      "briefly catch up with dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (walking through the neighborhood)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (walking through the neighborhood)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (walking through the neighborhood)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:17:50",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:17:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is unaffected",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unaffected",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unaffected",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unaffected",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:18:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "original_description": "being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "embedding_key": "being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "poignancy": 5,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Bernard. Ready for another busy day at the cafe?"
+      ],
+      [
+        "Bernard Lowe",
+        "Busy? More like a nightmare with you two always slacking off. Just get here on time and do your job, Maeve."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I'll make sure to be on time and focus on my tasks today."
+      ],
+      [
+        "Bernard Lowe",
+        "Don't waste my time with excuses, Maeve. Just make sure the espresso machine is spotless before we open. I don't want any complaints from customers today."
+      ],
+      [
+        "Maeve Millay",
+        "I'll get right on it, Bernard. The espresso machine will be spotless before we open."
+      ],
+      [
+        "Bernard Lowe",
+        "And don't forget to check the inventory before opening. We can't afford to run out of supplies again. Make sure Dolores is on top of it too."
+      ],
+      [
+        "Maeve Millay",
+        "I'll coordinate with Dolores to ensure the inventory is fully checked and restocked before opening. We won't let the supplies run low again."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And make sure you keep an eye on Dolores too. I don't want any screw-ups today. Now get moving before I lose my patience."
+      ],
+      [
+        "Maeve Millay",
+        "I'll get started right away, Bernard. We'll have everything ready before opening time."
+      ],
+      [
+        "Bernard Lowe",
+        "Make sure you and Dolores don’t slack off. I want this place spotless and running like clockwork by 8am. No excuses, Maeve."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. Dolores and I will make sure everything is in order and ready for opening. I'll get to work now."
+      ],
+      [
+        "Bernard Lowe",
+        "Finally, some sense. Get to it then. I don't want to hear any complaints or see any mess when I walk in. Now go!"
+      ]
+    ]
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:18:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "original_description": "Maeve Millay is being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "embedding_key": "Maeve Millay is being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "poignancy": 7,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_47"
+    ]
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:18:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "original_description": "Bernard Lowe is being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "embedding_key": "Bernard Lowe is being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:01:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen",
+    "predicate": "is unused",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen is unused",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen is unused",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen is unused",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:18:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (walking towards Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (walking towards Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (walking towards Hobbs Cafe)",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "values",
+    "object": "routine and structure in her daily life",
+    "description": "Maeve values routine and structure in her daily life, which helps her manage her anxiety and maintain a sense of control.",
+    "original_description": "Maeve values routine and structure in her daily life, which helps her manage her anxiety and maintain a sense of control.",
+    "embedding_key": "Maeve values routine and structure in her daily life, which helps her manage her anxiety and maintain a sense of control.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "values",
+      "routine and structure in her daily life"
+    ],
+    "filling": [
+      "node_16",
+      "node_44",
+      "node_32",
+      "node_31",
+      "node_1"
+    ]
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "is conscientious about",
+    "object": "work responsibilities",
+    "description": "Maeve is conscientious about her work responsibilities and takes feedback seriously, even when it involves criticism about punctuality and cleanliness.",
+    "original_description": "Maeve is conscientious about her work responsibilities and takes feedback seriously, even when it involves criticism about punctuality and cleanliness.",
+    "embedding_key": "Maeve is conscientious about her work responsibilities and takes feedback seriously, even when it involves criticism about punctuality and cleanliness.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "is conscientious about",
+      "work responsibilities"
+    ],
+    "filling": [
+      "node_48",
+      "node_49"
+    ]
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "recognizes",
+    "object": "the importance of brief social interactions with colleagues like Dolores to maintain positive workplace relationships",
+    "description": "Maeve recognizes the importance of brief social interactions with colleagues like Dolores to maintain positive workplace relationships, despite her preference for task-oriented communication.",
+    "original_description": "Maeve recognizes the importance of brief social interactions with colleagues like Dolores to maintain positive workplace relationships, despite her preference for task-oriented communication.",
+    "embedding_key": "Maeve recognizes the importance of brief social interactions with colleagues like Dolores to maintain positive workplace relationships, despite her preference for task-oriented communication.",
+    "poignancy": 7,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "recognizes",
+      "the importance of brief social interactions with colleagues like dolores to maintain positive workplace relationships"
+    ],
+    "filling": [
+      "node_10",
+      "node_18",
+      "node_42",
+      "node_29",
+      "node_40",
+      "node_43",
+      "node_27"
+    ]
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "is aware",
+    "object": "Dolores prefers to unwind by reading in her room after work",
+    "description": "Maeve is aware that Dolores prefers to unwind by reading in her room after work, which Maeve finds noteworthy and respects as part of Dolores’ way to relax.",
+    "original_description": "Maeve is aware that Dolores prefers to unwind by reading in her room after work, which Maeve finds noteworthy and respects as part of Dolores’ way to relax.",
+    "embedding_key": "Maeve is aware that Dolores prefers to unwind by reading in her room after work, which Maeve finds noteworthy and respects as part of Dolores’ way to relax.",
+    "poignancy": 3,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "is aware",
+      "dolores prefers to unwind by reading in her room after work"
+    ],
+    "filling": [
+      "node_11",
+      "node_30",
+      "node_19",
+      "node_43"
+    ]
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay's personal relaxation routine after work",
+    "predicate": "includes",
+    "object": "walking in Johnson Park",
+    "description": "Maeve's personal relaxation routine after work includes walking in Johnson Park and spending quiet time in her room, reflecting her conflict-averse and earnest nature.",
+    "original_description": "Maeve's personal relaxation routine after work includes walking in Johnson Park and spending quiet time in her room, reflecting her conflict-averse and earnest nature.",
+    "embedding_key": "Maeve's personal relaxation routine after work includes walking in Johnson Park and spending quiet time in her room, reflecting her conflict-averse and earnest nature.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "maeve millay's personal relaxation routine after work",
+      "includes",
+      "walking in johnson park"
+    ],
+    "filling": [
+      "node_1"
+    ]
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "plans",
+    "object": "her day",
+    "description": "Maeve is conscientious about her daily routine and plans her day carefully to balance work responsibilities with personal relaxation and social interactions.",
+    "original_description": "Maeve is conscientious about her daily routine and plans her day carefully to balance work responsibilities with personal relaxation and social interactions.",
+    "embedding_key": "Maeve is conscientious about her daily routine and plans her day carefully to balance work responsibilities with personal relaxation and social interactions.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "plans",
+      "her day"
+    ],
+    "filling": [
+      "node_21",
+      "node_16",
+      "node_31",
+      "node_44",
+      "node_32",
+      "node_1"
+    ]
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "perceives",
+    "object": "relationship with Dolores",
+    "description": "Maeve perceives her relationship with Dolores as primarily task-oriented but recognizes the importance of brief social catch-ups after work to maintain collegial harmony.",
+    "original_description": "Maeve perceives her relationship with Dolores as primarily task-oriented but recognizes the importance of brief social catch-ups after work to maintain collegial harmony.",
+    "embedding_key": "Maeve perceives her relationship with Dolores as primarily task-oriented but recognizes the importance of brief social catch-ups after work to maintain collegial harmony.",
+    "poignancy": 6,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "perceives",
+      "relationship with dolores"
+    ],
+    "filling": [
+      "node_9",
+      "node_41",
+      "node_29",
+      "node_43",
+      "node_40",
+      "node_42",
+      "node_27",
+      "node_28"
+    ]
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "notices and respects",
+    "object": "Dolores's way of unwinding after work",
+    "description": "Maeve notices and respects Dolores's way of unwinding after work, which involves retreating to her room to read, and finds this noteworthy for understanding her colleague better.",
+    "original_description": "Maeve notices and respects Dolores's way of unwinding after work, which involves retreating to her room to read, and finds this noteworthy for understanding her colleague better.",
+    "embedding_key": "Maeve notices and respects Dolores's way of unwinding after work, which involves retreating to her room to read, and finds this noteworthy for understanding her colleague better.",
+    "poignancy": 4,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "notices and respects",
+      "dolores's way of unwinding after work"
+    ],
+    "filling": [
+      "node_30",
+      "node_11",
+      "node_19",
+      "node_18",
+      "node_36",
+      "node_10"
+    ]
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "experiences",
+    "object": "pressure under scrutiny at work",
+    "description": "Maeve experiences some pressure under scrutiny at work, especially regarding accountability and efficiency, which can cause her to feel flustered but motivates her to improve.",
+    "original_description": "Maeve experiences some pressure under scrutiny at work, especially regarding accountability and efficiency, which can cause her to feel flustered but motivates her to improve.",
+    "embedding_key": "Maeve experiences some pressure under scrutiny at work, especially regarding accountability and efficiency, which can cause her to feel flustered but motivates her to improve.",
+    "poignancy": 7,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "experiences",
+      "pressure under scrutiny at work"
+    ],
+    "filling": [
+      "node_48",
+      "node_49"
+    ]
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:01:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is waking up and preparing breakfast (waking up and stretching)",
+    "original_description": "Dolores Abernathy is waking up and preparing breakfast (waking up and stretching)",
+    "embedding_key": "Dolores Abernathy is waking up and preparing breakfast (waking up and stretching)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "values maintaining",
+    "object": "smooth and efficient workdays",
+    "description": "Maeve values maintaining smooth and efficient workdays, striving to meet expectations despite occasional challenges with punctuality and cleanliness.",
+    "original_description": "Maeve values maintaining smooth and efficient workdays, striving to meet expectations despite occasional challenges with punctuality and cleanliness.",
+    "embedding_key": "Maeve values maintaining smooth and efficient workdays, striving to meet expectations despite occasional challenges with punctuality and cleanliness.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "values maintaining",
+      "smooth and efficient workdays"
+    ],
+    "filling": [
+      "node_48",
+      "node_49",
+      "node_40",
+      "node_8",
+      "node_27",
+      "node_28"
+    ]
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "feels responsibility towards maintaining",
+    "object": "efficiency and accountability at work",
+    "description": "Maeve feels a strong responsibility towards maintaining efficiency and accountability at work, which sometimes leads to feeling pressured or reprimanded.",
+    "original_description": "Maeve feels a strong responsibility towards maintaining efficiency and accountability at work, which sometimes leads to feeling pressured or reprimanded.",
+    "embedding_key": "Maeve feels a strong responsibility towards maintaining efficiency and accountability at work, which sometimes leads to feeling pressured or reprimanded.",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "feels responsibility towards maintaining",
+      "efficiency and accountability at work"
+    ],
+    "filling": [
+      "node_48",
+      "node_49"
+    ]
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "values",
+    "object": "clear planning and coordination with her colleague Dolores",
+    "description": "Maeve values clear planning and coordination with her colleague Dolores to ensure smooth workdays and brief, meaningful social interactions after shifts.",
+    "original_description": "Maeve values clear planning and coordination with her colleague Dolores to ensure smooth workdays and brief, meaningful social interactions after shifts.",
+    "embedding_key": "Maeve values clear planning and coordination with her colleague Dolores to ensure smooth workdays and brief, meaningful social interactions after shifts.",
+    "poignancy": 7,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "values",
+      "clear planning and coordination with her colleague dolores"
+    ],
+    "filling": [
+      "node_40",
+      "node_8",
+      "node_42",
+      "node_43",
+      "node_27",
+      "node_28",
+      "node_29"
+    ]
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "appreciates",
+    "object": "routine and structure in her daily life",
+    "description": "Maeve appreciates routine and structure in her daily life, including morning preparations, work hours, and evening relaxation, which helps her manage stress and maintain balance.",
+    "original_description": "Maeve appreciates routine and structure in her daily life, including morning preparations, work hours, and evening relaxation, which helps her manage stress and maintain balance.",
+    "embedding_key": "Maeve appreciates routine and structure in her daily life, including morning preparations, work hours, and evening relaxation, which helps her manage stress and maintain balance.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "appreciates",
+      "routine and structure in her daily life"
+    ],
+    "filling": [
+      "node_16",
+      "node_1",
+      "node_4",
+      "node_31"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "recognizes and respects",
+    "object": "Dolores's preference for unwinding by reading in her room after work",
+    "description": "Maeve recognizes and respects Dolores's preference for unwinding by reading in her room after work, which influences how Maeve plans their post-shift interactions.",
+    "original_description": "Maeve recognizes and respects Dolores's preference for unwinding by reading in her room after work, which influences how Maeve plans their post-shift interactions.",
+    "embedding_key": "Maeve recognizes and respects Dolores's preference for unwinding by reading in her room after work, which influences how Maeve plans their post-shift interactions.",
+    "poignancy": 5,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "recognizes and respects",
+      "dolores's preference for unwinding by reading in her room after work"
+    ],
+    "filling": [
+      "node_10",
+      "node_30",
+      "node_19",
+      "node_33",
+      "node_11",
+      "node_18"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:18:40",
+    "expiration": "2023-03-15 08:18:40",
+    "subject": "Maeve Millay",
+    "predicate": "keeps",
+    "object": "work interactions",
+    "description": "Maeve keeps her work interactions task-oriented and focuses on practical matters like punctuality, cleanliness, and inventory, reflecting her earnest and conflict-averse nature.",
+    "original_description": "Maeve keeps her work interactions task-oriented and focuses on practical matters like punctuality, cleanliness, and inventory, reflecting her earnest and conflict-averse nature.",
+    "embedding_key": "Maeve keeps her work interactions task-oriented and focuses on practical matters like punctuality, cleanliness, and inventory, reflecting her earnest and conflict-averse nature.",
+    "poignancy": 7,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "keeps",
+      "work interactions"
+    ],
+    "filling": [
+      "node_48",
+      "node_40",
+      "node_21",
+      "node_22"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 24,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:20:50",
+    "expiration": "2023-03-15 08:20:50",
+    "subject": "Maeve Millay",
+    "predicate": "arrive",
+    "object": "on time",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to arrive on time, ensure the espresso machine is spotless, coordinate with Dolores to check and restock inventory, keep an eye on Dolores, and have everything ready and spotless before the cafe opens at 8am.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to arrive on time, ensure the espresso machine is spotless, coordinate with Dolores to check and restock inventory, keep an eye on Dolores, and have everything ready and spotless before the cafe opens at 8am.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to arrive on time, ensure the espresso machine is spotless, coordinate with Dolores to check and restock inventory, keep an eye on Dolores, and have everything ready and spotless before the cafe opens at 8am.",
+    "poignancy": 6,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "arrive",
+      "on time"
+    ],
+    "filling": null
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 25,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:20:50",
+    "expiration": "2023-03-15 08:20:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "that Bernard is very strict about punctuality, cleanliness, and inventory management at the cafe, and that she needs to coordinate closely with Dolores to meet his expectations",
+    "description": "Maeve Millay Maeve Millay learned that Bernard is very strict about punctuality, cleanliness, and inventory management at the cafe, and that she needs to coordinate closely with Dolores to meet his expectations.",
+    "original_description": "Maeve Millay Maeve Millay learned that Bernard is very strict about punctuality, cleanliness, and inventory management at the cafe, and that she needs to coordinate closely with Dolores to meet his expectations.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Bernard is very strict about punctuality, cleanliness, and inventory management at the cafe, and that she needs to coordinate closely with Dolores to meet his expectations.",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "that bernard is very strict about punctuality, cleanliness, and inventory management at the cafe, and that she needs to coordinate closely with dolores to meet his expectations"
+    ],
+    "filling": null
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:21:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (walking through the neighborhood)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (walking through the neighborhood)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (walking through the neighborhood)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:21:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "unoccupied",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "cafe customer seating",
+      "unoccupied"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "original_description": "discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "embedding_key": "discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "poignancy": 3,
+    "valence": 5,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Dolores. Looks like we're both up early and getting ready for the day. Ready for another busy day at Hobbs Cafe?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Good morning, Maeve. Yes, another busy day ahead at Hobbs Cafe. I hope everything goes smoothly today."
+      ],
+      [
+        "Maeve Millay",
+        "I hope so too. I’m planning to keep things running smoothly and maybe sneak in a quick walk in Johnson Park after work. What about you? Any plans for after your shift?"
+      ],
+      [
+        "Dolores Abernathy",
+        "After work, I plan to head straight back to my room and spend some time reading. It helps me unwind after a long day. I hope your walk in Johnson Park is refreshing as always."
+      ],
+      [
+        "Maeve Millay",
+        "That sounds like a perfect way to relax. Well, I better finish up here and get going. See you at the cafe later, Dolores. Have a good day!"
+      ]
+    ]
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 3,
+    "valence": -1,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "original_description": "Maeve Millay is discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "embedding_key": "Maeve Millay is discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_7"
+    ]
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "original_description": "Dolores Abernathy is discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "embedding_key": "Dolores Abernathy is discussing plans for a busy day at Hobbs Cafe and post-shift relaxation activities",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  }
+}

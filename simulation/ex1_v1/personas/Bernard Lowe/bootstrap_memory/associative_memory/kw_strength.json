@@ -1,0 +1,26 @@
+{
+  "kw_strength_thought": {
+    "bernard lowe": 2,
+    "maeve millay unlocking the front door, preparing the espresso machine, and checking the milk inventory before the morning rush": 1,
+    "maeve quickly understood her instructions to unlock the front door, prep the espresso machine, and check the milk inventory before the morning rush": 1,
+    "needs to remember": 1,
+    "observed": 1,
+    "plan": 1
+  },
+  "kw_strength_event": {
+    "bathroom sink": 2,
+    "bed": 1,
+    "behind the cafe counter": 5,
+    "bernard lowe": 9,
+    "cafe counter": 1,
+    "dolores abernathy": 4,
+    "hobbs cafe": 6,
+    "maeve millay": 5,
+    "morning routine": 1,
+    "none": 6,
+    "opening": 1,
+    "toilet": 1,
+    "use": 1,
+    "water": 1
+  }
+}

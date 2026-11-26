@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕📋",
+      "description": "managing the cafe, monitoring baristas, and handling operations (reviewing inventory stock levels) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to clean the station before an inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, we need to keep the counter clear; Mr. Lowe will be checking the station soon and we can't afford any mistakes."
+        ],
+        [
+          "Maeve Millay",
+          "I know, I know! I'm wiping it down as fast as I can, just keep moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. Let's just finish up so we don't give him any reason to complain."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to clean the station before an inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, we need to keep the counter clear; Mr. Lowe will be checking the station soon and we can't afford any mistakes."
+        ],
+        [
+          "Maeve Millay",
+          "I know, I know! I'm wiping it down as fast as I can, just keep moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Right. Let's just finish up so we don't give him any reason to complain."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:32:50"
+  }
+}

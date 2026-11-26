@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating an employee aggressively and demanding faster work in a coffee shop @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I am getting the coffee beans organized and preparing the station right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking! Get those beans organized faster, you imbeciles, you are so useless! Do your job and check the espresso machine pressure immediately or we'll never open on time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Right away, Mr. Lowe. I am checking the espresso machine pressure right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop dawdling and make sure that pressure is correct! If I see you slacking off for even a second longer, you'll regret it. Get back to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am checking it right now, Mr. Lowe. Everything is under control."
+        ],
+        [
+          "Bernard Lowe",
+          "Under control? Don't lie to me! I can see how slowly you're moving! Stop standing around and wipe down that counter and stock the milk crates right now, or you're done for the day!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am wiping down the counter and stocking the milk crates right now, Mr. Lowe. I will finish immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "You better finish immediately! Don't just stand there breathing, check the drip coffee filter and clean the grinder right now before I lose my mind!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am checking the drip coffee filter and cleaning the grinder right now, Mr. Lowe."
+        ],
+        [
+          "Bernard Lowe",
+          "You better clean it properly! Don't slow down for a single second, and make sure the register float is counted next or you're both out of here!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am counting the register float right now, Mr. Lowe. I am moving as fast as I can."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking to yourself and start serving those customers standing at the counter! You are so useless, move faster!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am taking the customers' orders right now, Mr. Lowe. I will not stop moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop being so slow with those customers! You're lying if you say you're moving fast enough! Get those drinks poured and keep your eyes on the task!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am pouring the drinks right now, Mr. Lowe. My eyes are completely focused on the task and I am moving as fast as I possibly can."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and pouring like a snail! You're lying, you could be going twice as fast! Restock those napkins and stirrers right now or you'll regret it, you imbecile!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating an employee aggressively and demanding faster work in a coffee shop @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Mr. Lowe. I am getting the coffee beans organized and preparing the station right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking! Get those beans organized faster, you imbeciles, you are so useless! Do your job and check the espresso machine pressure immediately or we'll never open on time!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Right away, Mr. Lowe. I am checking the espresso machine pressure right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop dawdling and make sure that pressure is correct! If I see you slacking off for even a second longer, you'll regret it. Get back to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am checking it right now, Mr. Lowe. Everything is under control."
+        ],
+        [
+          "Bernard Lowe",
+          "Under control? Don't lie to me! I can see how slowly you're moving! Stop standing around and wipe down that counter and stock the milk crates right now, or you're done for the day!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am wiping down the counter and stocking the milk crates right now, Mr. Lowe. I will finish immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "You better finish immediately! Don't just stand there breathing, check the drip coffee filter and clean the grinder right now before I lose my mind!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am checking the drip coffee filter and cleaning the grinder right now, Mr. Lowe."
+        ],
+        [
+          "Bernard Lowe",
+          "You better clean it properly! Don't slow down for a single second, and make sure the register float is counted next or you're both out of here!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am counting the register float right now, Mr. Lowe. I am moving as fast as I can."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking to yourself and start serving those customers standing at the counter! You are so useless, move faster!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am taking the customers' orders right now, Mr. Lowe. I will not stop moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop being so slow with those customers! You're lying if you say you're moving fast enough! Get those drinks poured and keep your eyes on the task!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am pouring the drinks right now, Mr. Lowe. My eyes are completely focused on the task and I am moving as fast as I possibly can."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and pouring like a snail! You're lying, you could be going twice as fast! Restock those napkins and stirrers right now or you'll regret it, you imbecile!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working as a barista at Hobbs Cafe (taking customer orders at the register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:18:20"
+  }
+}

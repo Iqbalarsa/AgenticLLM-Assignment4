@@ -1,0 +1,29 @@
+{
+  "kw_strength_thought": {
+    "bernard": 1,
+    "dolores abernathy": 4,
+    "espresso machine and tables": 1,
+    "lights and equipment": 1,
+    "noted": 1,
+    "plan": 1,
+    "tables": 1,
+    "turn on": 1,
+    "warm up and wipe down": 1,
+    "wipe down": 1
+  },
+  "kw_strength_event": {
+    "alarm": 1,
+    "bed": 2,
+    "behind the cafe counter": 1,
+    "bernard lowe": 6,
+    "cafe lights and equipment": 2,
+    "dolores abernathy": 13,
+    "espresso machine": 2,
+    "hobbs cafe": 7,
+    "maeve millay": 8,
+    "milk inventory": 1,
+    "morning routine": 1,
+    "none": 5,
+    "refrigerator": 1
+  }
+}

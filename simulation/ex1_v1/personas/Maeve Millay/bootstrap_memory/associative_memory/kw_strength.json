@@ -1,0 +1,28 @@
+{
+  "kw_strength_thought": {
+    "espresso machine": 1,
+    "front door": 1,
+    "hobbs cafe": 3,
+    "learned": 1,
+    "maeve millay": 6,
+    "milk inventory": 1,
+    "noted": 1,
+    "plan": 1,
+    "prep": 1,
+    "unlock": 1,
+    "walk": 2
+  },
+  "kw_strength_event": {
+    "bed": 2,
+    "behind the cafe counter": 1,
+    "bernard lowe": 4,
+    "breakfast": 1,
+    "desk": 1,
+    "dolores abernathy": 6,
+    "hobbs cafe": 8,
+    "items": 1,
+    "maeve millay": 11,
+    "morning routine": 1,
+    "none": 4
+  }
+}

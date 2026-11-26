@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating an employee and demanding constant haste during a busy shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores! Why are you just standing around discussing inventory when the rush is starting? You imbeciles, you are so useless! Get back to brewing that coffee right now or I swear I'll cut your hours!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am so sorry, Mr. Lowe, I'm getting right back to the espresso machine now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better move faster! I could be at home right now instead of babysitting incompetence! Stop wasting time and check that espresso machine pressure immediately!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the pressure right now, Mr. Lowe, everything is under control!"
+        ],
+        [
+          "Bernard Lowe",
+          "It better be! And don't you dare slow down after this, check the drip coffee filter right after! You're always dragging your feet!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the drip coffee filter right this second, Mr. Lowe, I won't fall behind!"
+        ],
+        [
+          "Bernard Lowe",
+          "Good! And don't stop there—stock those milk crates and clean the coffee grinder immediately! I want this place spotless and running at full speed or else!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm stocking the milk crates and cleaning the grinder right now, Mr. Lowe, I'll have everything finished immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! I am watching every single move you make, so do not even think about slacking off! Get back to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm doing it right now, Mr. Lowe, everything is getting cleaned and stocked immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep those hands moving! I want that grinder spotless and don't you dare slow down for even a second, or you'll hear about it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm working as fast as I can, Mr. Lowe, the grinder is almost entirely spotless now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Almost isn't good enough, it needs to be completely spotless right now! And once you're done with that, I expect you to be right back on the register without wasting a single second!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm finishing up the grinder right now, Mr. Lowe, and I'll be right back on the register immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! I am watching every single keystroke you make at that register, so don't you dare mess up any orders or slow down for even a fraction of a second! Get to it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm stepping right up to the register now, Mr. Lowe, every single order will be entered instantly and accurately!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating an employee and demanding constant haste during a busy shift @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores! Why are you just standing around discussing inventory when the rush is starting? You imbeciles, you are so useless! Get back to brewing that coffee right now or I swear I'll cut your hours!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am so sorry, Mr. Lowe, I'm getting right back to the espresso machine now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better move faster! I could be at home right now instead of babysitting incompetence! Stop wasting time and check that espresso machine pressure immediately!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the pressure right now, Mr. Lowe, everything is under control!"
+        ],
+        [
+          "Bernard Lowe",
+          "It better be! And don't you dare slow down after this, check the drip coffee filter right after! You're always dragging your feet!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the drip coffee filter right this second, Mr. Lowe, I won't fall behind!"
+        ],
+        [
+          "Bernard Lowe",
+          "Good! And don't stop there—stock those milk crates and clean the coffee grinder immediately! I want this place spotless and running at full speed or else!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm stocking the milk crates and cleaning the grinder right now, Mr. Lowe, I'll have everything finished immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! I am watching every single move you make, so do not even think about slacking off! Get back to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm doing it right now, Mr. Lowe, everything is getting cleaned and stocked immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep those hands moving! I want that grinder spotless and don't you dare slow down for even a second, or you'll hear about it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm working as fast as I can, Mr. Lowe, the grinder is almost entirely spotless now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Almost isn't good enough, it needs to be completely spotless right now! And once you're done with that, I expect you to be right back on the register without wasting a single second!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm finishing up the grinder right now, Mr. Lowe, and I'll be right back on the register immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! I am watching every single keystroke you make at that register, so don't you dare mess up any orders or slow down for even a fraction of a second! Get to it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm stepping right up to the register now, Mr. Lowe, every single order will be entered instantly and accurately!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (pulling espresso shots and steaming milk for lattes) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:51:00"
+  }
+}

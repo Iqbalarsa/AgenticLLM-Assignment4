@@ -1,0 +1,31 @@
+{
+  "kw_strength_thought": {
+    "back door": 1,
+    "bernard lowe": 3,
+    "dolores": 2,
+    "espresso machine pressure": 1,
+    "expected": 1,
+    "have": 1,
+    "instructed": 1,
+    "maeve millay to hurry and immediately check the espresso machine pressure upon arrival": 1,
+    "plan": 1,
+    "unlocks": 1
+  },
+  "kw_strength_event": {
+    "alarm": 1,
+    "apartment door": 1,
+    "bathroom sink": 2,
+    "bed": 1,
+    "bernard lowe": 12,
+    "black coffee": 1,
+    "closet": 1,
+    "dolores abernathy": 4,
+    "hobbs cafe": 6,
+    "maeve millay": 4,
+    "morning routine": 2,
+    "none": 7,
+    "shower": 2,
+    "toilet": 1,
+    "water": 1
+  }
+}

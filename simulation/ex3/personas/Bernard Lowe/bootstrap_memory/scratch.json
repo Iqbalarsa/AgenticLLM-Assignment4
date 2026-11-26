@@ -1,0 +1,444 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 13:13:50",
+  "curr_tile": [
+    79,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "mean, impatient, short-tempered, unapologetic",
+  "learned": "Bernard Lowe is the boss of Hobbs Cafe. He is a mean-spirited person that often says: \"I hate working here, you are all useless. I could be at home right now!\". He is the cause of regular stress for his employees Dolores and Maeve, as he is not socially very capable. For example, he interupts them mid-sentence, says \"You're lying!\" a lot without real cause and overuses \"The client is always right!\" even when it is not really applicable, actually believing they must be wrong. He also yells at them \"Stop being lazy, you are not doing your part!\" often. He usually acts grumpy and gets mad easily. For example, he will scream and swear at Dolores and Maeve \"You imbeciles, you are so useless! Do your job!\" when they are looking away for a couple seconds.",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 67,
+  "importance_ele_n": 8,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00 am",
+    "walk to Hobbs cafe from 7:00 am to 8:00 am",
+    "manage the cafe, monitor baristas, and handle operations from 8:00 am to 4:00 pm",
+    "walk home from 4:00 pm to 5:00 pm",
+    "relax and unwind at home from 5:00 pm to 8:00 pm",
+    "have dinner from 8:00 pm to 9:00 pm",
+    "prepare for bed and go to sleep from 9:00 pm to 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine (turning off the alarm)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (stretching in bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (getting out of bed)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (walking to the bathroom)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (brushing teeth and washing face)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (using the toilet)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (getting dressed in work clothes)",
+      10
+    ],
+    [
+      "waking up and completing the morning routine (checking personal items and keys)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (putting on shoes)",
+      5
+    ],
+    [
+      "waking up and completing the morning routine (locking the front door)",
+      5
+    ],
+    [
+      "walking to Hobbs cafe (waking up and finishing morning routine)",
+      5
+    ],
+    [
+      "walking to Hobbs cafe (putting on jacket and shoes)",
+      5
+    ],
+    [
+      "walking to Hobbs cafe (locking apartment door)",
+      1
+    ],
+    [
+      "hurrying off to open the cafe after receiving a harsh reprimand",
+      0
+    ],
+    [
+      "walking to Hobbs cafe (locking apartment door)",
+      4
+    ],
+    [
+      "walking to Hobbs cafe (walking down the residential street)",
+      2
+    ],
+    [
+      "berating a subordinate for wasting time and demanding they hurry to open the cafe",
+      0
+    ],
+    [
+      "walking to Hobbs cafe (walking down the residential street)",
+      8
+    ],
+    [
+      "walking to Hobbs cafe (crossing the main avenue)",
+      10
+    ],
+    [
+      "walking to Hobbs cafe (navigating through the commercial district)",
+      10
+    ],
+    [
+      "walking to Hobbs cafe (approaching Hobbs cafe entrance)",
+      10
+    ],
+    [
+      "walking to Hobbs cafe (checking watch outside the cafe)",
+      5
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (unlocking the cafe front door)",
+      1
+    ],
+    [
+      "berating a subordinate for perceived laziness and incompetence while demanding faster work",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (unlocking the cafe front door)",
+      1
+    ],
+    [
+      "harassing an employee about working faster",
+      4
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (unlocking the cafe front door)",
+      8
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (turning on the main lights)",
+      10
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (disabling the security alarm)",
+      7
+    ],
+    [
+      "harshly reprimanding a slow employee and demanding better performance at the register",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (disabling the security alarm)",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (checking the cash register float)",
+      5
+    ],
+    [
+      "harshly berating a staff member and demanding rapid completion of tasks in a cafe",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (checking the cash register float)",
+      9
+    ],
+    [
+      "berating an employee for moving too slowly and demanding faster work around the coffee shop",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (checking the cash register float)",
+      1
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (yelling at employees for arriving barely on time)",
+      15
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (reviewing the morning operations schedule)",
+      1
+    ],
+    [
+      "berating an employee aggressively and demanding faster work in a coffee shop",
+      5
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (reviewing the morning operations schedule)",
+      7
+    ],
+    [
+      "harshly berating a panicked employee and demanding rapid task completion",
+      2
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (reviewing the morning operations schedule)",
+      12
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (inspecting the kitchen cleanliness)",
+      7
+    ],
+    [
+      "berating an employee and demanding constant haste during a busy shift",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (inspecting the kitchen cleanliness)",
+      13
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (scolding baristas for looking away)",
+      15
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (monitoring barista coffee preparation)",
+      14
+    ],
+    [
+      "bernadette berating dolores about her speed and efficiency at the coffee shop",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (monitoring barista coffee preparation)",
+      2
+    ],
+    [
+      "harshly berating a subordinate and demanding faster work amidst high workplace tension",
+      2
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (monitoring barista coffee preparation)",
+      14
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (complaining about hating working at the cafe)",
+      4
+    ],
+    [
+      "yelling at an employee and demanding faster work while expressing deep frustration with the job",
+      4
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (complaining about hating working at the cafe)",
+      5
+    ],
+    [
+      "berating a subordinate aggressively for perceived slacking and demanding constant, silent labor",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (complaining about hating working at the cafe)",
+      6
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (reviewing inventory stock levels)",
+      7
+    ],
+    [
+      "berating a subordinate and demanding maximum speed for ongoing cleaning tasks",
+      4
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (reviewing inventory stock levels)",
+      4
+    ],
+    [
+      "harshly berating an employee and demanding faster work speed",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (reviewing inventory stock levels)",
+      9
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (accusing employees of lying about task completion)",
+      9
+    ],
+    [
+      "berating a panicked employee for working too slowly while demanding continuous, high-speed task execution",
+      4
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (accusing employees of lying about task completion)",
+      3
+    ],
+    [
+      "harshly berating a slow and incompetent employee and demanding faster work",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (accusing employees of lying about task completion)",
+      3
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (handling customer service complaints aggressively)",
+      30
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (ranting about the client always being wrong)",
+      15
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (monitoring afternoon cafe operations)",
+      30
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (screaming at staff for perceived laziness)",
+      15
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (checking daily financial receipts)",
+      20
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (insulting employee competence)",
+      15
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (overseeing afternoon cleanup routines)",
+      20
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (securing the cash drawers)",
+      15
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (locking the storage rooms)",
+      11
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (turning off interior lights)",
+      1
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations (setting the security alarm)",
+      1
+    ],
+    [
+      "walking home",
+      60
+    ],
+    [
+      "relaxing and unwinding at home",
+      180
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "preparing for bed",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing the morning routine",
+      60
+    ],
+    [
+      "walking to Hobbs cafe",
+      60
+    ],
+    [
+      "managing the cafe, monitoring baristas, and handling operations",
+      420
+    ],
+    [
+      "walking home",
+      60
+    ],
+    [
+      "relaxing and unwinding at home",
+      180
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "preparing for bed",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 13:08:00",
+  "act_duration": 30,
+  "act_description": "managing the cafe, monitoring baristas, and handling operations (handling customer service complaints aggressively)",
+  "act_pronunciatio": "☕️",
+  "act_event": [
+    "Bernard Lowe",
+    "managing",
+    "cafe"
+  ],
+  "act_obj_description": "actively managed",
+  "act_obj_pronunciatio": "📊",
+  "act_obj_event": [
+    "behind the cafe counter",
+    "managed",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 45,
+    "Maeve Millay": 1
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

@@ -1,0 +1,28 @@
+{
+  "kw_strength_thought": {
+    "arrive": 1,
+    "behind the counter": 1,
+    "bernard": 1,
+    "counter": 1,
+    "dolores abernathy": 6,
+    "hobbs cafe": 2,
+    "morning shift at hobbs cafe": 1,
+    "needs to get": 1,
+    "plan": 1,
+    "prepare": 1,
+    "waiting": 1,
+    "walk": 2
+  },
+  "kw_strength_event": {
+    "alarm": 1,
+    "bed": 2,
+    "behind the cafe counter": 1,
+    "bernard lowe": 6,
+    "dolores abernathy": 11,
+    "glass of water": 1,
+    "hobbs cafe": 9,
+    "maeve millay": 8,
+    "morning routine": 1,
+    "none": 4
+  }
+}

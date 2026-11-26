@@ -1,0 +1,32 @@
+{
+  "kw_strength_thought": {
+    "bernard lowe": 4,
+    "concluded": 1,
+    "dolores abernathy": 1,
+    "dolores abernathy is entirely useless and slow at her job": 1,
+    "ensuring": 1,
+    "maeve": 1,
+    "maeve millay": 1,
+    "monitor": 1,
+    "observed": 1,
+    "plan": 1
+  },
+  "kw_strength_event": {
+    "alarm": 1,
+    "bathroom sink": 2,
+    "behind the cafe counter": 1,
+    "bernard lowe": 12,
+    "cafe lights and equipment": 1,
+    "dolores abernathy": 6,
+    "espresso machine": 1,
+    "hobbs cafe": 7,
+    "keys and wallet": 1,
+    "kitchen sink": 1,
+    "maeve millay": 7,
+    "morning routine": 1,
+    "none": 5,
+    "refrigerator": 1,
+    "toilet": 1,
+    "use": 2
+  }
+}

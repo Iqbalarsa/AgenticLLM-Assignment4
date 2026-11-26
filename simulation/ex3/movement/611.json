@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        25
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs cafe (navigating through the commercial district) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the workspace quickly to avoid a supervisor's complaints @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores! We better hurry and get everything set up before Bernard arrives; you know how he gets when we're behind."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! You're right, I'm unlocking the door right now. Let's hurry so we don't give him any reason to complain."
+        ],
+        [
+          "Maeve Millay",
+          "I'll grab the aprons and start prepping the counter right away!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the workspace quickly to avoid a supervisor's complaints @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores! We better hurry and get everything set up before Bernard arrives; you know how he gets when we're behind."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! You're right, I'm unlocking the door right now. Let's hurry so we don't give him any reason to complain."
+        ],
+        [
+          "Maeve Millay",
+          "I'll grab the aprons and start prepping the counter right away!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:40:50"
+  }
+}

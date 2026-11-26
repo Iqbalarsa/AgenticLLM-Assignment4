@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "managing the cafe, monitoring baristas, and handling operations (yelling at employees for arriving barely on time) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to finish preparing their workstations before their supervisor inspects the area @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, we need to move faster; if Bernard sees us slowing down even for a second, he'll give us trouble."
+        ],
+        [
+          "Dolores Abernathy",
+          "You're right, I'm trying, just let me get this counter wiped down so we can finish the setup before he comes over."
+        ],
+        [
+          "Maeve Millay",
+          "Just keep your eyes moving, Dolores, I'm finishing up the drip coffee right now so we have zero downtime before he checks the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm hurrying, my hands are just shaking a bit, but I'll have this cleared in a second."
+        ],
+        [
+          "Maeve Millay",
+          "Just breathe and keep moving, Dolores! If he catches us standing still, there won't be any end to his complaints."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying, Maeve. I've got the counter clean now, let me just grab the extra napkins and stock them before he walks out."
+        ],
+        [
+          "Maeve Millay",
+          "Do it quickly, Dolores, I'm locking in the register now and I don't want him finding a single flaw!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm on it, napkins are going in right now—just tell me if you see him coming out of the back room yet."
+        ],
+        [
+          "Maeve Millay",
+          "I don't see him yet, but keep your hands moving! Just get those napkins stuffed and let's lock down our stations before he steps foot out here."
+        ],
+        [
+          "Dolores Abernathy",
+          "They're all stocked, my station is ready—let's just stay busy so he doesn't have a single thing to complain about."
+        ],
+        [
+          "Maeve Millay",
+          "Good, let's keep our heads down and stay busy; he's stepping out now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to finish preparing their workstations before their supervisor inspects the area @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Dolores, we need to move faster; if Bernard sees us slowing down even for a second, he'll give us trouble."
+        ],
+        [
+          "Dolores Abernathy",
+          "You're right, I'm trying, just let me get this counter wiped down so we can finish the setup before he comes over."
+        ],
+        [
+          "Maeve Millay",
+          "Just keep your eyes moving, Dolores, I'm finishing up the drip coffee right now so we have zero downtime before he checks the register."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm hurrying, my hands are just shaking a bit, but I'll have this cleared in a second."
+        ],
+        [
+          "Maeve Millay",
+          "Just breathe and keep moving, Dolores! If he catches us standing still, there won't be any end to his complaints."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying, Maeve. I've got the counter clean now, let me just grab the extra napkins and stock them before he walks out."
+        ],
+        [
+          "Maeve Millay",
+          "Do it quickly, Dolores, I'm locking in the register now and I don't want him finding a single flaw!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm on it, napkins are going in right now—just tell me if you see him coming out of the back room yet."
+        ],
+        [
+          "Maeve Millay",
+          "I don't see him yet, but keep your hands moving! Just get those napkins stuffed and let's lock down our stations before he steps foot out here."
+        ],
+        [
+          "Dolores Abernathy",
+          "They're all stocked, my station is ready—let's just stay busy so he doesn't have a single thing to complain about."
+        ],
+        [
+          "Maeve Millay",
+          "Good, let's keep our heads down and stay busy; he's stepping out now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:03:30"
+  }
+}

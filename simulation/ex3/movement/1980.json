@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating a subordinate and demanding maximum speed for ongoing cleaning tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop being lazy, you are not doing your part! Why is that counter still taking you this long to wipe down? You imbeciles, you are so useless! Do your job!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard! I'm going as fast as I can, I'll finish it right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You were moving at a snail's pace just now! I could be at home right now instead of dealing with your incompetence. Hurry up and finish!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, I'll finish it immediately, I won't stop again!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better finish it right now, because I am watching your every move! Stop wasting time and get back to work!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm right on it, Bernard, not another second wasted, I'm cleaning it as fast as humanly possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! And don't you dare slow down once you're done with that counter, because there are still milk crates to stock and the espresso machine needs a deep clean! Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard! Right on it, stocking the crates and cleaning the espresso machine right now without a single pause, I won't waste a second!"
+        ],
+        [
+          "Bernard Lowe",
+          "I want to see that speed maintained! If I catch you slacking off for even a single second, you'll hear about it. Get to the espresso machine now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm heading straight to the espresso machine now, Bernard, scrubbing it immediately without pausing for a single fraction of a second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better scrub that steam wand until it shines! I am standing right here watching your every move, so don't even think about slowing down or taking a breath!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm scrubbing it right now, Bernard, not a second to lose, I'm cleaning every inch of it at maximum speed without stopping!"
+        ],
+        [
+          "Bernard Lowe",
+          "That's it, put some actual muscle into it! Don't you dare slack off or slow down for even a fraction of a second, or you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm scrubbing it as hard and fast as I can, Bernard, not a single pause, I'm keeping the maximum speed going right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep that pace up! And don't think I'm taking my eyes off you once the espresso machine is done, because those milk crates won't stock themselves!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm keeping the pace, Bernard, scrubbing as fast as I can, and I'll rush straight to the milk crates the second this wand is done without wasting a single second!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        72,
+        19
+      ],
+      "pronunciato": "☕🥪",
+      "description": "having lunch and continuing to work as a barista at Hobbs Cafe (eating lunch in the break room) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating a subordinate and demanding maximum speed for ongoing cleaning tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop being lazy, you are not doing your part! Why is that counter still taking you this long to wipe down? You imbeciles, you are so useless! Do your job!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard! I'm going as fast as I can, I'll finish it right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You were moving at a snail's pace just now! I could be at home right now instead of dealing with your incompetence. Hurry up and finish!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, I'll finish it immediately, I won't stop again!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better finish it right now, because I am watching your every move! Stop wasting time and get back to work!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm right on it, Bernard, not another second wasted, I'm cleaning it as fast as humanly possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! And don't you dare slow down once you're done with that counter, because there are still milk crates to stock and the espresso machine needs a deep clean! Move!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard! Right on it, stocking the crates and cleaning the espresso machine right now without a single pause, I won't waste a second!"
+        ],
+        [
+          "Bernard Lowe",
+          "I want to see that speed maintained! If I catch you slacking off for even a single second, you'll hear about it. Get to the espresso machine now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm heading straight to the espresso machine now, Bernard, scrubbing it immediately without pausing for a single fraction of a second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better scrub that steam wand until it shines! I am standing right here watching your every move, so don't even think about slowing down or taking a breath!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm scrubbing it right now, Bernard, not a second to lose, I'm cleaning every inch of it at maximum speed without stopping!"
+        ],
+        [
+          "Bernard Lowe",
+          "That's it, put some actual muscle into it! Don't you dare slack off or slow down for even a fraction of a second, or you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm scrubbing it as hard and fast as I can, Bernard, not a single pause, I'm keeping the maximum speed going right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep that pace up! And don't think I'm taking my eyes off you once the espresso machine is done, because those milk crates won't stock themselves!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm keeping the pace, Bernard, scrubbing as fast as I can, and I'll rush straight to the milk crates the second this wand is done without wasting a single second!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:29:00"
+  }
+}

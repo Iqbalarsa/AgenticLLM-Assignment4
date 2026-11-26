@@ -1,0 +1,30 @@
+{
+  "kw_strength_thought": {
+    "back door": 2,
+    "cafe": 2,
+    "dolores abernathy": 4,
+    "hurry": 2,
+    "plan": 1,
+    "unlock": 2
+  },
+  "kw_strength_event": {
+    "alarm": 1,
+    "bed": 2,
+    "behind the cafe counter": 2,
+    "bernard lowe": 4,
+    "bread": 1,
+    "breakfast": 3,
+    "cooking area": 1,
+    "dolores abernathy": 11,
+    "hobbs cafe": 7,
+    "kitchen": 1,
+    "kitchen sink": 2,
+    "maeve millay": 5,
+    "morning shift": 1,
+    "none": 7,
+    "opening": 1,
+    "refrigerator": 2,
+    "toaster": 1,
+    "water": 2
+  }
+}

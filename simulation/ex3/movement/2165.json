@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🤨",
+      "description": "managing the cafe, monitoring baristas, and handling operations (accusing employees of lying about task completion) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "rushing to complete prep work and restocking under pressure from management @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, make sure you get those fresh batches of drip coffee finished quickly, we can't afford to fall behind with the service bar restocking right now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm moving as fast as I possibly can, Dolores! Just make sure those cups and napkins are stocked right now or Bernard will have our heads!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm working as fast as I can, I just need to finish grabbing these last stacks of napkins before Bernard checks on the front counter."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "rushing to complete prep work and restocking under pressure from management @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, make sure you get those fresh batches of drip coffee finished quickly, we can't afford to fall behind with the service bar restocking right now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm moving as fast as I possibly can, Dolores! Just make sure those cups and napkins are stocked right now or Bernard will have our heads!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm working as fast as I can, I just need to finish grabbing these last stacks of napkins before Bernard checks on the front counter."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:59:50"
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Maeve Millay",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 12:00 pm, have lunch at 12:00 pm, work as a barista at Hobbs Cafe from 1:00 pm to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, have dinner at 8:00 pm, spend time in the room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 12:00 pm, have lunch at 12:00 pm, work as a barista at Hobbs Cafe from 1:00 pm to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, have dinner at 8:00 pm, spend time in the room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 12:00 pm, have lunch at 12:00 pm, work as a barista at Hobbs Cafe from 1:00 pm to 4:00 pm, walk in Johnson Park from 4:00 pm to 7:00 pm, have dinner at 8:00 pm, spend time in the room from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:35:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is waking up and completing the morning routine (eating breakfast)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (eating breakfast)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (eating breakfast)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:45:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "drinking",
+    "object": "glass of water",
+    "description": "Maeve Millay is waking up and completing the morning routine (drinking a glass of water)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (drinking a glass of water)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (drinking a glass of water)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "glass of water"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (checking weather forecast)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (checking weather forecast)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (checking weather forecast)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:05:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (gathering apartment keys)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (gathering apartment keys)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (gathering apartment keys)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is unattended",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is unattended",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:desk is unattended",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "desk",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:40",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs cafe",
+    "description": "Bernard Lowe is walking to Hobbs cafe (stepping out onto the morning sidewalk)",
+    "original_description": "Bernard Lowe is walking to Hobbs cafe (stepping out onto the morning sidewalk)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs cafe (stepping out onto the morning sidewalk)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:22:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "hurrying an employee to arrive and begin morning prep work",
+    "original_description": "hurrying an employee to arrive and begin morning prep work",
+    "embedding_key": "hurrying an employee to arrive and begin morning prep work",
+    "poignancy": 3,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Bernard. I am on my way to the cafe now to open up."
+      ],
+      [
+        "Bernard Lowe",
+        "Well, stop dawdling and pick up the pace, Maeve. We have a lot of prep to get done before eight, and I don't want any excuses."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I am walking as fast as I can. I will be there shortly."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And make sure you check the espresso machine pressure the moment you walk through that door instead of standing around wasting time."
+      ]
+    ]
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is hurrying an employee to arrive and begin morning prep work",
+    "original_description": "Maeve Millay is hurrying an employee to arrive and begin morning prep work",
+    "embedding_key": "Maeve Millay is hurrying an employee to arrive and begin morning prep work",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_17"
+    ]
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:50",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is hurrying an employee to arrive and begin morning prep work",
+    "original_description": "Bernard Lowe is hurrying an employee to arrive and begin morning prep work",
+    "embedding_key": "Bernard Lowe is hurrying an employee to arrive and begin morning prep work",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:22:50",
+    "expiration": "2023-03-15 08:22:50",
+    "subject": "Maeve Millay",
+    "predicate": "walk",
+    "object": "cafe",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to walk quickly to the cafe to open up and check the espresso machine pressure immediately upon arrival.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to walk quickly to the cafe to open up and check the espresso machine pressure immediately upon arrival.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to walk quickly to the cafe to open up and check the espresso machine pressure immediately upon arrival.",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "walk",
+      "cafe"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:22:50",
+    "expiration": "2023-03-15 08:22:50",
+    "subject": "Maeve Millay",
+    "predicate": "learned",
+    "object": "espresso machine pressure",
+    "description": "Maeve Millay Maeve Millay learned that Bernard Lowe expects her to check the espresso machine pressure immediately upon arriving at the cafe.",
+    "original_description": "Maeve Millay Maeve Millay learned that Bernard Lowe expects her to check the espresso machine pressure immediately upon arriving at the cafe.",
+    "embedding_key": "Maeve Millay Maeve Millay learned that Bernard Lowe expects her to check the espresso machine pressure immediately upon arriving at the cafe.",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "learned",
+      "espresso machine pressure"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "Hobbs cafe",
+    "description": "Bernard Lowe is walking to Hobbs cafe (grumbling about having to go to work)",
+    "original_description": "Bernard Lowe is walking to Hobbs cafe (grumbling about having to go to work)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs cafe (grumbling about having to go to work)",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:24:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "hurrying to the cafe to unlock the back door and check the espresso machine pressure before opening",
+    "original_description": "hurrying to the cafe to unlock the back door and check the espresso machine pressure before opening",
+    "embedding_key": "hurrying to the cafe to unlock the back door and check the espresso machine pressure before opening",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Hi Maeve, we better hurry up and get to the cafe. Bernard wants us to unlock the back door and check the espresso machine pressure right away before we open at eight."
+      ],
+      [
+        "Maeve Millay",
+        "Right, I'm walking as fast as I can. Let's make sure we get that pressure checked right when we walk in so Bernard doesn't give us a hard time."
+      ],
+      [
+        "Dolores Abernathy",
+        "Agreed, let's pick up the pace so we can get right to work."
+      ]
+    ]
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is hurrying to the cafe to unlock the back door and check the espresso machine pressure before opening",
+    "original_description": "Maeve Millay is hurrying to the cafe to unlock the back door and check the espresso machine pressure before opening",
+    "embedding_key": "Maeve Millay is hurrying to the cafe to unlock the back door and check the espresso machine pressure before opening",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_23"
+    ]
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:24:50",
+    "expiration": "2023-03-15 08:24:50",
+    "subject": "Maeve Millay",
+    "predicate": "unlock",
+    "object": "back door of the cafe",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to unlock the back door of the cafe and check the espresso machine pressure right away before opening at eight.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to unlock the back door of the cafe and check the espresso machine pressure right away before opening at eight.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to unlock the back door of the cafe and check the espresso machine pressure right away before opening at eight.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "unlock",
+      "back door of the cafe"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:24:50",
+    "expiration": "2023-03-15 08:24:50",
+    "subject": "Maeve Millay",
+    "predicate": "check",
+    "object": "espresso machine pressure",
+    "description": "Maeve Millay Maeve Millay noted that she and Dolores need to check the espresso machine pressure right when they arrive to avoid getting a hard time from Bernard.",
+    "original_description": "Maeve Millay Maeve Millay noted that she and Dolores need to check the espresso machine pressure right when they arrive to avoid getting a hard time from Bernard.",
+    "embedding_key": "Maeve Millay Maeve Millay noted that she and Dolores need to check the espresso machine pressure right when they arrive to avoid getting a hard time from Bernard.",
+    "poignancy": 3,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "check",
+      "espresso machine pressure"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:35:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (navigating the sidewalk along commercial buildings)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (navigating the sidewalk along commercial buildings)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (navigating the sidewalk along commercial buildings)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Maeve Millay is sleeping",
+    "original_description": "Maeve Millay is sleeping",
+    "embedding_key": "Maeve Millay is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "turning off",
+    "object": "alarm",
+    "description": "Maeve Millay is waking up and completing the morning routine (turning off the alarm)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (turning off the alarm)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (turning off the alarm)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "alarm"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "vacated",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacated",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacated",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacated",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Maeve Millay is waking up and completing the morning routine (stretching in bed)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (stretching in bed)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (stretching in bed)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is open",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+    "predicate": "used",
+    "object": "dressed",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being used to get dressed",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being used to get dressed",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being used to get dressed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "closet",
+      "dressed"
+    ],
+    "filling": null
+  }
+}

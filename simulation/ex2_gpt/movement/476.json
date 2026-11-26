@@ -1,0 +1,132 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. Ready for another busy day at the cafe?"
+        ],
+        [
+          "Bernard Lowe",
+          "Busy? More like a nightmare with you two always slacking off. Just get here on time and do your job, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'll make sure to be on time and focus on my tasks today."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with excuses, Maeve. Just make sure the espresso machine is spotless before we open. I don't want any complaints from customers today."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get right on it, Bernard. The espresso machine will be spotless before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't forget to check the inventory before opening. We can't afford to run out of supplies again. Make sure Dolores is on top of it too."
+        ],
+        [
+          "Maeve Millay",
+          "I'll coordinate with Dolores to ensure the inventory is fully checked and restocked before opening. We won't let the supplies run low again."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And make sure you keep an eye on Dolores too. I don't want any screw-ups today. Now get moving before I lose my patience."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get started right away, Bernard. We'll have everything ready before opening time."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure you and Dolores don’t slack off. I want this place spotless and running like clockwork by 8am. No excuses, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. Dolores and I will make sure everything is in order and ready for opening. I'll get to work now."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally, some sense. Get to it then. I don't want to hear any complaints or see any mess when I walk in. Now go!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        85,
+        37
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (walking towards Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        30
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded about workplace punctuality, cleanliness, and inventory management with emphasis on accountability and efficiency @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. Ready for another busy day at the cafe?"
+        ],
+        [
+          "Bernard Lowe",
+          "Busy? More like a nightmare with you two always slacking off. Just get here on time and do your job, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I'll make sure to be on time and focus on my tasks today."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with excuses, Maeve. Just make sure the espresso machine is spotless before we open. I don't want any complaints from customers today."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get right on it, Bernard. The espresso machine will be spotless before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't forget to check the inventory before opening. We can't afford to run out of supplies again. Make sure Dolores is on top of it too."
+        ],
+        [
+          "Maeve Millay",
+          "I'll coordinate with Dolores to ensure the inventory is fully checked and restocked before opening. We won't let the supplies run low again."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And make sure you keep an eye on Dolores too. I don't want any screw-ups today. Now get moving before I lose my patience."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get started right away, Bernard. We'll have everything ready before opening time."
+        ],
+        [
+          "Bernard Lowe",
+          "Make sure you and Dolores don’t slack off. I want this place spotless and running like clockwork by 8am. No excuses, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. Dolores and I will make sure everything is in order and ready for opening. I'll get to work now."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally, some sense. Get to it then. I don't want to hear any complaints or see any mess when I walk in. Now go!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:18:20"
+  }
+}

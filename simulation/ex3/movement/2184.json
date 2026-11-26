@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating a slow and incompetent employee and demanding faster work @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop dawdling over your lunch, Dolores! You think you can just stand around wasting time while the espresso machine is half-cleaned? You are so slow and useless, I could be at home right now! Get back to work immediately and finish wiping that down, you're lying if you think you're working fast enough!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe! I'm finishing it right now, I'll have it spotless immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Spotless doesn't mean anything if it takes you all afternoon to do it! Stop moving like you've got lead in your shoes and finish restocking those cups right now, you imbecile!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! Right away, I'm moving as fast as I can, I'm sorry!"
+        ],
+        [
+          "Bernard Lowe",
+          "I'll believe it when I see it! You're always dragging your feet and wasting time, and I hate working here with incompetent staff like you! Stop looking at me and get those cups stocked before I dock your pay!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm stocking them right now, Mr. Lowe, please don't dock my pay, I'm working as fast as I possibly can!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be, because I'm watching your every move! Do not slow down for even a second, or you'll regret it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I won't stop, I'm putting the cups away right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare slow down now! Keep those hands moving and make sure every single napkin is refilled properly, or you'll hear from me again!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm refilling the napkins right now, Mr. Lowe, I won't stop, I'm doing it as fast as I can!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better keep those hands moving! I hate working here with useless staff like you, always dragging your feet! Don't you dare slow down for even a single second!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm refilling them right this second, Mr. Lowe, I'm not stopping, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not stop! I'm keeping my eyes on you, so don't think you can slack off the second I look away! Get those napkins fully stocked right now, you imbecile!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! The napkins are completely full, I'm moving right on to the next task, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there telling me promises, get to the register and check the line! You're so painfully slow and incompetent, I could be at home right now! Move faster, you imbecile!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading to the register right now, Mr. Lowe, I'm checking it immediately, I'm sorry!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating a slow and incompetent employee and demanding faster work @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop dawdling over your lunch, Dolores! You think you can just stand around wasting time while the espresso machine is half-cleaned? You are so slow and useless, I could be at home right now! Get back to work immediately and finish wiping that down, you're lying if you think you're working fast enough!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe! I'm finishing it right now, I'll have it spotless immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Spotless doesn't mean anything if it takes you all afternoon to do it! Stop moving like you've got lead in your shoes and finish restocking those cups right now, you imbecile!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! Right away, I'm moving as fast as I can, I'm sorry!"
+        ],
+        [
+          "Bernard Lowe",
+          "I'll believe it when I see it! You're always dragging your feet and wasting time, and I hate working here with incompetent staff like you! Stop looking at me and get those cups stocked before I dock your pay!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm stocking them right now, Mr. Lowe, please don't dock my pay, I'm working as fast as I possibly can!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be, because I'm watching your every move! Do not slow down for even a second, or you'll regret it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I won't stop, I'm putting the cups away right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare slow down now! Keep those hands moving and make sure every single napkin is refilled properly, or you'll hear from me again!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm refilling the napkins right now, Mr. Lowe, I won't stop, I'm doing it as fast as I can!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better keep those hands moving! I hate working here with useless staff like you, always dragging your feet! Don't you dare slow down for even a single second!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm refilling them right this second, Mr. Lowe, I'm not stopping, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not stop! I'm keeping my eyes on you, so don't think you can slack off the second I look away! Get those napkins fully stocked right now, you imbecile!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! The napkins are completely full, I'm moving right on to the next task, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there telling me promises, get to the register and check the line! You're so painfully slow and incompetent, I could be at home right now! Move faster, you imbecile!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading to the register right now, Mr. Lowe, I'm checking it immediately, I'm sorry!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "continuing to work as a barista at Hobbs Cafe (brewing fresh batches of drip coffee) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:03:00"
+  }
+}

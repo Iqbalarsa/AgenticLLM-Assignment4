@@ -1,0 +1,99 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly reprimanding a slow employee and demanding better performance at the register @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop standing around wasting time, Dolores! You imbeciles are always so useless. Get to the register and do your job before I dock your pay!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right on it, Mr. Lowe, I'm taking care of the register right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better be, because I'm watching every move you make! Stop dawdling and make sure you don't mess up any orders!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I am completely focused on the orders and making sure everything is running smoothly."
+        ],
+        [
+          "Bernard Lowe",
+          "You better be focused, because one more mistake and you'll be out on the street. Stop wasting time and get back to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm working as fast as I can, Mr. Lowe, everything is completely under control at the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Under control? Don't lie to me! I see how slow you're moving. Pick up the pace right now or you're done!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm moving as fast as I possibly can, Mr. Lowe, I won't let you down."
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! I don't want to see you slack off for even a single second, or you'll regret it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Mr. Lowe, I'm keeping my eyes right on the register and staying entirely focused."
+        ],
+        [
+          "Bernard Lowe",
+          "Good, see that you keep it that way! And stop looking at me like that, get back to ringing up those customers!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm ringing them up right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't talk back to me, just keep working! If I see you slow down again, there will be serious consequences!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm focusing entirely on the register, Mr. Lowe, right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Silence and get those orders processed! I hate working here with people who can't even handle a simple register!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm processing them as fast as I possibly can, Mr. Lowe."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working as a barista and serving customers at Hobbs Cafe (operating the cash register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (grinding fresh coffee beans for the morning rush) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:34:10"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating a subordinate aggressively for perceived slacking and demanding constant, silent labor @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time eating and organizing! I could be at home right now! You imbeciles, you are so useless! Get back to work immediately and stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'm getting right back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You were taking your sweet time over there! Move faster, Dolores, or you're out of a job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm moving as fast as I can, Mr. Lowe, I promise. I won't make any mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Promises mean nothing! I hate working here, you are all useless! Keep your eyes on the register and stop slacking off!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, right away, I'm focusing completely on the register now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! I am watching every single move you make, so do not even think about slacking off again! I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I understand, I'm watching the register and not wasting a single second."
+        ],
+        [
+          "Bernard Lowe",
+          "Good, you better not! Keep your hands moving and don't even blink or you'll regret it! I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm keeping my hands moving, I won't stop for anything."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare slow down now! I'm watching your every move, you useless imbecile! I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm going as fast as I possibly can, right here at the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking back and just do your job! You're wasting time right now by speaking to me instead of serving customers! I hate working here, you are useless!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll stay completely quiet and keep working right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Silence and just work! I hate working here, you are all useless! Keep those hands moving or you're finished!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm working in absolute silence right now, not a word."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating a subordinate aggressively for perceived slacking and demanding constant, silent labor @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time eating and organizing! I could be at home right now! You imbeciles, you are so useless! Get back to work immediately and stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'm getting right back to it now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You were taking your sweet time over there! Move faster, Dolores, or you're out of a job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm moving as fast as I can, Mr. Lowe, I promise. I won't make any mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Promises mean nothing! I hate working here, you are all useless! Keep your eyes on the register and stop slacking off!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, right away, I'm focusing completely on the register now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! I am watching every single move you make, so do not even think about slacking off again! I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I understand, I'm watching the register and not wasting a single second."
+        ],
+        [
+          "Bernard Lowe",
+          "Good, you better not! Keep your hands moving and don't even blink or you'll regret it! I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm keeping my hands moving, I won't stop for anything."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't you dare slow down now! I'm watching your every move, you useless imbecile! I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm going as fast as I possibly can, right here at the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking back and just do your job! You're wasting time right now by speaking to me instead of serving customers! I hate working here, you are useless!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll stay completely quiet and keep working right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Silence and just work! I hate working here, you are all useless! Keep those hands moving or you're finished!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm working in absolute silence right now, not a word."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "continuing to work as a barista at Hobbs Cafe (cleaning the espresso machine steam wand) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:12:00"
+  }
+}

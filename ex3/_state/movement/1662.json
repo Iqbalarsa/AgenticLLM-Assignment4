@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "bernadette berating dolores about her speed and efficiency at the coffee shop @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, what on earth are you doing taking so long with those beans? Stop standing around wasting time and get that espresso machine running! You are entirely useless if I don't breathe down your neck every second!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am so sorry, Mr. Lowe! I'm grinding them right now, I'll have the shots pulling immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and move faster! You're dragging your feet again, and the register isn't going to run itself either. Get those shots pulled right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Right away, Mr. Lowe! The shots are pulling now, I'm moving as fast as I can!"
+        ],
+        [
+          "Bernard Lowe",
+          "Well stop dawdling and check the pressure on that machine before you ruin the whole batch! You imbeciles are so useless, I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the pressure right now, Mr. Lowe, everything is under control!"
+        ],
+        [
+          "Bernard Lowe",
+          "Under control? Don't lie to me, your pace is pathetic! Stop wasting time talking and get back to the register before I dock your hours, you useless imbecile!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading to the register right now, Mr. Lowe, I won't waste another second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Stop dawdling and make sure you greet the customers immediately when they step up, don't just stand there daydreaming! Get to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm at the register right now, Mr. Lowe, ready for the next customer!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! And stop staring off into space, look sharp and keep your eyes on the line! I hate working here, you are all useless. I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! My eyes are right on the line, I'm ready!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop blinking at me like a deer in headlights and wipe down that counter while you wait! You're always standing around doing nothing, I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm wiping down the counter right now, Mr. Lowe! Everything is spotless, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "Spotless? You missed a spot right there! Don't you dare slow down now, keep moving and look alert! I hate working here, you are all useless. I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've wiped that spot clean, Mr. Lowe! I'm keeping my eyes right on the counter and staying completely alert!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "bernadette berating dolores about her speed and efficiency at the coffee shop @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, what on earth are you doing taking so long with those beans? Stop standing around wasting time and get that espresso machine running! You are entirely useless if I don't breathe down your neck every second!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am so sorry, Mr. Lowe! I'm grinding them right now, I'll have the shots pulling immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and move faster! You're dragging your feet again, and the register isn't going to run itself either. Get those shots pulled right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Right away, Mr. Lowe! The shots are pulling now, I'm moving as fast as I can!"
+        ],
+        [
+          "Bernard Lowe",
+          "Well stop dawdling and check the pressure on that machine before you ruin the whole batch! You imbeciles are so useless, I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm checking the pressure right now, Mr. Lowe, everything is under control!"
+        ],
+        [
+          "Bernard Lowe",
+          "Under control? Don't lie to me, your pace is pathetic! Stop wasting time talking and get back to the register before I dock your hours, you useless imbecile!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading to the register right now, Mr. Lowe, I won't waste another second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Stop dawdling and make sure you greet the customers immediately when they step up, don't just stand there daydreaming! Get to work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm at the register right now, Mr. Lowe, ready for the next customer!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! And stop staring off into space, look sharp and keep your eyes on the line! I hate working here, you are all useless. I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! My eyes are right on the line, I'm ready!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop blinking at me like a deer in headlights and wipe down that counter while you wait! You're always standing around doing nothing, I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm wiping down the counter right now, Mr. Lowe! Everything is spotless, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "Spotless? You missed a spot right there! Don't you dare slow down now, keep moving and look alert! I hate working here, you are all useless. I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've wiped that spot clean, Mr. Lowe! I'm keeping my eyes right on the counter and staying completely alert!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working as a barista at Hobbs Cafe (wiping down the espresso bar and steam wands) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:36:00"
+  }
+}

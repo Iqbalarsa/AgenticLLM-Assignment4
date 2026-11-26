@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕😩",
+      "description": "managing the cafe, monitoring baristas, and handling operations (complaining about hating working at the cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "handing over register duties during a lunch break @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm heading out for my lunch break now. Can you take over the register while I'm away?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, yes, go on, hurry up! Just leave the register, I've got it, keep moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll be back shortly."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "handing over register duties during a lunch break @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm heading out for my lunch break now. Can you take over the register while I'm away?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, yes, go on, hurry up! Just leave the register, I've got it, keep moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you, Maeve. I'll be back shortly."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:05:40"
+  }
+}

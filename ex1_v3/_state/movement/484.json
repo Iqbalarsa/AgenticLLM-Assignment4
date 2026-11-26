@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating and rushing an employee who is hurrying to open and clean the cafe @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just heading over to the cafe now to get things ready for opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally! Stop dawdling and get moving, Maeve! You're already wasting time and I expect the cafe to be prepped immediately. I hate working here, you are all useless. I could be at home right now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm hurrying right now, Bernard. I'll be there in just a moment to start prepping."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop being lazy, you are not doing your part! Get over here right now or you're fired!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm running as fast as I can, Bernard! I'm almost there right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! Don't you dare slow down for even a second, or you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm right outside now, Bernard! I'm coming in right this second to start!"
+        ],
+        [
+          "Bernard Lowe",
+          "Get behind that counter immediately and start wiping down those tables! Don't just stand there staring at me!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm heading behind the counter right now, Bernard! I'm wiping them down immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking back to me and wipe those tables faster! You are completely useless!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm wiping them as fast as I can, Bernard! Right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Faster! I don't want to see you slowing down for even a fraction of a second, or you'll be out on the street!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm wiping them as fast as humanly possible, Bernard! Right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your hands moving! If I see one speck of dust left on those tables, you're done for! Stop slacking off!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm keeping my hands moving, Bernard! Not stopping at all, right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me any excuses! Just keep cleaning and stop looking at me like an imbecile!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working as a barista at Hobbs Cafe (turning on the cafe lights and equipment) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating and rushing an employee who is hurrying to open and clean the cafe @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm just heading over to the cafe now to get things ready for opening."
+        ],
+        [
+          "Bernard Lowe",
+          "Finally! Stop dawdling and get moving, Maeve! You're already wasting time and I expect the cafe to be prepped immediately. I hate working here, you are all useless. I could be at home right now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm hurrying right now, Bernard. I'll be there in just a moment to start prepping."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop being lazy, you are not doing your part! Get over here right now or you're fired!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm running as fast as I can, Bernard! I'm almost there right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! Don't you dare slow down for even a second, or you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm right outside now, Bernard! I'm coming in right this second to start!"
+        ],
+        [
+          "Bernard Lowe",
+          "Get behind that counter immediately and start wiping down those tables! Don't just stand there staring at me!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm heading behind the counter right now, Bernard! I'm wiping them down immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking back to me and wipe those tables faster! You are completely useless!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm wiping them as fast as I can, Bernard! Right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Faster! I don't want to see you slowing down for even a fraction of a second, or you'll be out on the street!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm wiping them as fast as humanly possible, Bernard! Right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep your hands moving! If I see one speck of dust left on those tables, you're done for! Stop slacking off!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm keeping my hands moving, Bernard! Not stopping at all, right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me any excuses! Just keep cleaning and stop looking at me like an imbecile!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:19:40"
+  }
+}

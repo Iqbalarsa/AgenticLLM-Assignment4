@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "harassing an employee while demanding faster work @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm just getting the lights and equipment turned on for the day."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time chatting, Dolores! The lights should have been on ten minutes ago. I hate working here, you are all useless. I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I apologize, Bernard. I'll finish getting everything ready right away."
+        ],
+        [
+          "Bernard Lowe",
+          "You better finish it right now, you imbecile! Stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Right away, Bernard. I'm taking care of it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You're just dragging your feet because you're useless! Get back to work before I dock your pay!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm working as fast as I can, Bernard. The machine is fully on now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me excuses! I don't pay you to stand around talking back! Get the tables wiped down immediately or you're done here!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm wiping the tables down right now, Bernard. Everything will be ready."
+        ],
+        [
+          "Bernard Lowe",
+          "You better do it right and stop being so slow! I'm watching your every move, so don't think you can slack off!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I am wiping them right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better not slack off for even a second! The client is always right, and right now you're failing!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am focusing entirely on the tables now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking back to me and just do your job! You are so useless!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard, I'm staying focused on the tables."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting breath and get back to work! You're completely useless!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "harassing an employee while demanding faster work @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm just getting the lights and equipment turned on for the day."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time chatting, Dolores! The lights should have been on ten minutes ago. I hate working here, you are all useless. I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I apologize, Bernard. I'll finish getting everything ready right away."
+        ],
+        [
+          "Bernard Lowe",
+          "You better finish it right now, you imbecile! Stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Right away, Bernard. I'm taking care of it right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You're just dragging your feet because you're useless! Get back to work before I dock your pay!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm working as fast as I can, Bernard. The machine is fully on now."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't give me excuses! I don't pay you to stand around talking back! Get the tables wiped down immediately or you're done here!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm wiping the tables down right now, Bernard. Everything will be ready."
+        ],
+        [
+          "Bernard Lowe",
+          "You better do it right and stop being so slow! I'm watching your every move, so don't think you can slack off!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I am wiping them right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You better not slack off for even a second! The client is always right, and right now you're failing!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I am focusing entirely on the tables now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking back to me and just do your job! You are so useless!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard, I'm staying focused on the tables."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting breath and get back to work! You're completely useless!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🚶‍♂️🔐",
+      "description": "walking to Hobbs Cafe (locking apartment door) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:16:00"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        14
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (checking for necessary items) @ the Ville:Bernard Lowe's apartment:main room:closet",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        118,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "discussing plans for a smooth workday and a brief catch-up after the shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Looks like we're both heading to Hobbs Cafe. Ready for another busy day?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Yes, ready as ever. Let's make sure the cafe runs smoothly today."
+        ],
+        [
+          "Maeve Millay",
+          "Absolutely, Dolores. Let's keep an eye on the morning rush and support each other. After work, we can catch up briefly before you head to your room to read, if that still works for you."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a good plan, Maeve. I'll see you after the shift for a quick catch-up before dinner. Let's have a productive day!"
+        ],
+        [
+          "Maeve Millay",
+          "Great, Dolores! I'll see you after work then. Have a good shift!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        118,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "discussing plans for a smooth workday and a brief catch-up after the shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Looks like we're both heading to Hobbs Cafe. Ready for another busy day?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Yes, ready as ever. Let's make sure the cafe runs smoothly today."
+        ],
+        [
+          "Maeve Millay",
+          "Absolutely, Dolores. Let's keep an eye on the morning rush and support each other. After work, we can catch up briefly before you head to your room to read, if that still works for you."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds like a good plan, Maeve. I'll see you after the shift for a quick catch-up before dinner. Let's have a productive day!"
+        ],
+        [
+          "Maeve Millay",
+          "Great, Dolores! I'll see you after work then. Have a good shift!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:08:50"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating an employee for moving too slowly and demanding faster work around the coffee shop @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop dawdling and wipe that counter faster! You're moving like you're sleepwalking, Dolores! Stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'm cleaning it as fast as I can right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! As fast as you can isn't fast enough, you imbeciles, you are so useless! Do your job and check the espresso machine pressure next, or you'll be out on the street!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm checking the espresso machine pressure right now, I won't make any mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there staring at the gauge, make sure the milk crates are stocked and the drip coffee filter is replaced immediately! You are so useless, I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm stocking the milk crates right now, Mr. Lowe, and replacing the filter immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking back and get to the coffee grinder! It's filthy, and you're moving like a snail! You are so useless, do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading straight to the coffee grinder now, Mr. Lowe, I'm cleaning it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking back and get to the coffee grinder! It's filthy, and you're moving like a snail! You are so useless, do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am cleaning the coffee grinder right now, Mr. Lowe, I won't waste another second."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop taking so long just to clean one part! Keep your eyes on your work and make sure the register float is counted correctly next, you incompetent slacker!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm counting the register float right now, Mr. Lowe, everything will be accurate."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop being so slow with the count! If there's a single penny missing, you'll hear about it! Hurry up and get back to serving customers, you imbeciles, you are so useless!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading right back to the service counter to help the customers now, Mr. Lowe, I'm working as fast as I possibly can."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop looking around and serve those patrons faster! You're moving like molasses, I could be at home right now instead of babysitting an incompetent slacker!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm serving the patrons right now, Mr. Lowe, I'm taking their orders as quickly as possible."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating an employee for moving too slowly and demanding faster work around the coffee shop @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop dawdling and wipe that counter faster! You're moving like you're sleepwalking, Dolores! Stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'm cleaning it as fast as I can right now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! As fast as you can isn't fast enough, you imbeciles, you are so useless! Do your job and check the espresso machine pressure next, or you'll be out on the street!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm checking the espresso machine pressure right now, I won't make any mistakes."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there staring at the gauge, make sure the milk crates are stocked and the drip coffee filter is replaced immediately! You are so useless, I could be at home right now!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm stocking the milk crates right now, Mr. Lowe, and replacing the filter immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking back and get to the coffee grinder! It's filthy, and you're moving like a snail! You are so useless, do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading straight to the coffee grinder now, Mr. Lowe, I'm cleaning it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop wasting time talking back and get to the coffee grinder! It's filthy, and you're moving like a snail! You are so useless, do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am cleaning the coffee grinder right now, Mr. Lowe, I won't waste another second."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop taking so long just to clean one part! Keep your eyes on your work and make sure the register float is counted correctly next, you incompetent slacker!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm counting the register float right now, Mr. Lowe, everything will be accurate."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop being so slow with the count! If there's a single penny missing, you'll hear about it! Hurry up and get back to serving customers, you imbeciles, you are so useless!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading right back to the service counter to help the customers now, Mr. Lowe, I'm working as fast as I possibly can."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop looking around and serve those patrons faster! You're moving like molasses, I could be at home right now instead of babysitting an incompetent slacker!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm serving the patrons right now, Mr. Lowe, I'm taking their orders as quickly as possible."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (brewing the first batch of drip coffee) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:59:50"
+  }
+}

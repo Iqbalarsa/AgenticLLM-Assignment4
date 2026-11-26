@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "instructing a coworker to hurry up and prepare the cafe for opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I am heading over to the cafe now to open up for the shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. Don't just stand there walking like a snail, pick up the pace, we've got a lot to set up before the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I am hurrying over right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Well, hurry up then! I don't want to see you dragging your feet once we get inside. Unlock the back door as soon as you arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I'll unlock the back door immediately upon my arrival."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And make sure you check the espresso machine pressure right away, I don't want any excuses about it being slow today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will check the espresso machine pressure right as I get in."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't waste time chatting with Maeve when she gets in either. We need everything prepped and ready before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I'll get straight to prepping everything the moment I walk in."
+        ],
+        [
+          "Bernard Lowe",
+          "See you inside then. Don't fall behind."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll see you inside, Bernard. I'm right behind you."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "instructing a coworker to hurry up and prepare the cafe for opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I am heading over to the cafe now to open up for the shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. Don't just stand there walking like a snail, pick up the pace, we've got a lot to set up before the doors open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I am hurrying over right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Well, hurry up then! I don't want to see you dragging your feet once we get inside. Unlock the back door as soon as you arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I'll unlock the back door immediately upon my arrival."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And make sure you check the espresso machine pressure right away, I don't want any excuses about it being slow today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I will check the espresso machine pressure right as I get in."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't waste time chatting with Maeve when she gets in either. We need everything prepped and ready before eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I'll get straight to prepping everything the moment I walk in."
+        ],
+        [
+          "Bernard Lowe",
+          "See you inside then. Don't fall behind."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll see you inside, Bernard. I'm right behind you."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        123,
+        50
+      ],
+      "pronunciato": "🚶‍♂️🔒",
+      "description": "walking to Hobbs Cafe (locking the apartment door) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:11:50"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "berating a subordinate for wasting time and demanding they hurry to open the cafe @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I am on my way to open up the cafe for our shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Well, hurry up then! Stop wasting time standing there talking and get to the cafe, you imbeciles, you are so useless! Do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading straight there now, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        31
+      ],
+      "pronunciato": "💬",
+      "description": "berating a subordinate for wasting time and demanding they hurry to open the cafe @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I am on my way to open up the cafe for our shift."
+        ],
+        [
+          "Bernard Lowe",
+          "Well, hurry up then! Stop wasting time standing there talking and get to the cafe, you imbeciles, you are so useless! Do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading straight there now, Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🚶‍♀️",
+      "description": "walking to Hobbs Cafe and starting her shift (walking down the street toward hobbs cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:17:50"
+  }
+}

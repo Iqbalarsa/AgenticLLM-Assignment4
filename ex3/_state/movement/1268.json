@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating a panicked employee and demanding rapid task completion @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time daydreaming over the milk steamer, Maeve! You are moving like a snail! Pick up the pace right now or find another job!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Bernard! I'm moving as fast as I can right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want excuses, I want results! Stop standing around and get those lattes out now, you imbecile!"
+        ],
+        [
+          "Maeve Millay",
+          "Right away, Bernard! I'm pouring them right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! And check the espresso machine pressure next, you're falling behind on your checklist already!"
+        ],
+        [
+          "Maeve Millay",
+          "Checking it right now, Bernard! I'm on it!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're on it, actually do it! And make sure you stock those milk crates in the back as soon as you're done, because I know you're just looking for an excuse to slack off!"
+        ],
+        [
+          "Maeve Millay",
+          "Stocking the milk crates right now, Bernard! Not a second wasted, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better keep that promise! And don't think I won't be watching your every move, so don't even try to waste a single second standing around!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm heading to the back right this second to stock them, Bernard! Nothing is being wasted!"
+        ],
+        [
+          "Bernard Lowe",
+          "Good! And when you finish that, you better clean the coffee grinder immediately, because I am watching you like a hawk and I won't tolerate any laziness!"
+        ],
+        [
+          "Maeve Millay",
+          "Cleaning the coffee grinder right this instant, Bernard! Everything will be spotless and ready!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better make sure it is! And don't slow down for even a second, or you'll hear from me again!"
+        ],
+        [
+          "Maeve Millay",
+          "I won't slow down at all, Bernard! The grinder is getting cleaned right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep that energy up! And don't forget to replace the drip coffee filter right after, because I hate working here and I won't have any incompetence under my watch!"
+        ],
+        [
+          "Maeve Millay",
+          "Replacing the drip coffee filter right this second, Bernard! Not a moment lost!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "brewing coffee and collaborating with Maeve and Bernard at Hobbs Cafe (brewing fresh batches of coffee) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating a panicked employee and demanding rapid task completion @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time daydreaming over the milk steamer, Maeve! You are moving like a snail! Pick up the pace right now or find another job!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Bernard! I'm moving as fast as I can right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "I don't want excuses, I want results! Stop standing around and get those lattes out now, you imbecile!"
+        ],
+        [
+          "Maeve Millay",
+          "Right away, Bernard! I'm pouring them right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better be! And check the espresso machine pressure next, you're falling behind on your checklist already!"
+        ],
+        [
+          "Maeve Millay",
+          "Checking it right now, Bernard! I'm on it!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you're on it, actually do it! And make sure you stock those milk crates in the back as soon as you're done, because I know you're just looking for an excuse to slack off!"
+        ],
+        [
+          "Maeve Millay",
+          "Stocking the milk crates right now, Bernard! Not a second wasted, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better keep that promise! And don't think I won't be watching your every move, so don't even try to waste a single second standing around!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm heading to the back right this second to stock them, Bernard! Nothing is being wasted!"
+        ],
+        [
+          "Bernard Lowe",
+          "Good! And when you finish that, you better clean the coffee grinder immediately, because I am watching you like a hawk and I won't tolerate any laziness!"
+        ],
+        [
+          "Maeve Millay",
+          "Cleaning the coffee grinder right this instant, Bernard! Everything will be spotless and ready!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better make sure it is! And don't slow down for even a second, or you'll hear from me again!"
+        ],
+        [
+          "Maeve Millay",
+          "I won't slow down at all, Bernard! The grinder is getting cleaned right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Keep that energy up! And don't forget to replace the drip coffee filter right after, because I hate working here and I won't have any incompetence under my watch!"
+        ],
+        [
+          "Maeve Millay",
+          "Replacing the drip coffee filter right this second, Bernard! Not a moment lost!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:30:20"
+  }
+}

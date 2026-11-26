@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        14
+      ],
+      "pronunciato": "🌅🛏️",
+      "description": "getting ready for the day and completing morning routine (waking up and getting out of bed) @ the Ville:Bernard Lowe's apartment:bathroom:shower",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        55
+      ],
+      "pronunciato": "🌅🍳",
+      "description": "waking up and preparing breakfast (waking up and stretching) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        49
+      ],
+      "pronunciato": "🪥🍽️",
+      "description": "getting ready for the day and eating breakfast (washing face and brushing teeth) @ the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:04:00"
+  }
+}

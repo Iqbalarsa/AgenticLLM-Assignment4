@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating a subordinate and demanding faster work amidst high workplace tension @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time wiping that same spot, Maeve! You are so useless! Get moving, I could be at home right now, and you're dragging your feet!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Bernard! I'm moving as fast as I can, right away!"
+        ],
+        [
+          "Bernard Lowe",
+          "Faster! You are not doing your part, stop dragging your feet or you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm right on it, Bernard! Not a single second wasted, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not be! Keep that steam wand spotless and don't you dare slow down, or you'll hear from me again!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard! The steam wand is spotless, I'm right on to the next task immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Good! And keep your eyes on the register too, Dolores is probably messing that up as we speak. I hate working here!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll check the register right away, Bernard! Everything will be handled instantly!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking about it, actually do it! You're both entirely incompetent and I have to watch every single move you make just to keep this place running!"
+        ],
+        [
+          "Maeve Millay",
+          "Right away, Bernard! I'm moving right now, no pause at all!"
+        ],
+        [
+          "Bernard Lowe",
+          "Move faster then! I shouldn't have to babysit every second of the day, you imbeciles are completely useless! Get back to work!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm moving, Bernard! I'm completely focused and working as fast as humanly possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking back to me and just do your job! I hate working here with a bunch of incompetents, keep moving!"
+        ],
+        [
+          "Maeve Millay",
+          "Silence and maximum speed, Bernard! I'm on it right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "That is loud enough, just keep your head down and work! I hate being stuck here dealing with your snail's pace!"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard! Not another word, just absolute speed right now!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "taking orders and managing the espresso machine at Hobbs Cafe (grinding coffee beans for espresso shots) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating a subordinate and demanding faster work amidst high workplace tension @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time wiping that same spot, Maeve! You are so useless! Get moving, I could be at home right now, and you're dragging your feet!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Bernard! I'm moving as fast as I can, right away!"
+        ],
+        [
+          "Bernard Lowe",
+          "Faster! You are not doing your part, stop dragging your feet or you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm right on it, Bernard! Not a single second wasted, I promise!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not be! Keep that steam wand spotless and don't you dare slow down, or you'll hear from me again!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard! The steam wand is spotless, I'm right on to the next task immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Good! And keep your eyes on the register too, Dolores is probably messing that up as we speak. I hate working here!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll check the register right away, Bernard! Everything will be handled instantly!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just stand there talking about it, actually do it! You're both entirely incompetent and I have to watch every single move you make just to keep this place running!"
+        ],
+        [
+          "Maeve Millay",
+          "Right away, Bernard! I'm moving right now, no pause at all!"
+        ],
+        [
+          "Bernard Lowe",
+          "Move faster then! I shouldn't have to babysit every second of the day, you imbeciles are completely useless! Get back to work!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm moving, Bernard! I'm completely focused and working as fast as humanly possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop talking back to me and just do your job! I hate working here with a bunch of incompetents, keep moving!"
+        ],
+        [
+          "Maeve Millay",
+          "Silence and maximum speed, Bernard! I'm on it right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "That is loud enough, just keep your head down and work! I hate being stuck here dealing with your snail's pace!"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard! Not another word, just absolute speed right now!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:40:00"
+  }
+}

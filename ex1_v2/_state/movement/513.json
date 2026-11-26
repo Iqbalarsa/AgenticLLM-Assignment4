@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs cafe (grumbling about having to go to work) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to the cafe to unlock the back door and check the espresso machine pressure before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, we better hurry up and get to the cafe. Bernard wants us to unlock the back door and check the espresso machine pressure right away before we open at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Right, I'm walking as fast as I can. Let's make sure we get that pressure checked right when we walk in so Bernard doesn't give us a hard time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Agreed, let's pick up the pace so we can get right to work."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        25
+      ],
+      "pronunciato": "💬",
+      "description": "hurrying to the cafe to unlock the back door and check the espresso machine pressure before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, we better hurry up and get to the cafe. Bernard wants us to unlock the back door and check the espresso machine pressure right away before we open at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Right, I'm walking as fast as I can. Let's make sure we get that pressure checked right when we walk in so Bernard doesn't give us a hard time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Agreed, let's pick up the pace so we can get right to work."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:24:30"
+  }
+}

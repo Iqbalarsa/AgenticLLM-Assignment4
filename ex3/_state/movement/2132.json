@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating a panicked employee for working too slowly while demanding continuous, high-speed task execution @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop dawdling over that coffee machine, Maeve! You are moving at a snail's pace and wasting company time. Hurry up and finish brewing that batch before I dock your pay!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard! I'm moving as fast as I can, I'll have it done right this second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You could be going twice that speed if you actually applied yourself instead of dragging your feet! Stop being lazy, you are not doing your part, and I could be at home right now instead of babysitting an imbecile! Get that drip coffee finished right this second or you're done!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Bernard! I'm pouring it right now, I swear I'm not wasting any time, please don't be mad!"
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better be pouring it! Don't you dare slow down for even a second once that pot is full! Move on to wiping down those counters immediately after, I don't want to see you standing around breathing!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard, right away! I'm moving to the counters immediately, I won't stop for a single second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better keep that pace up! I'm watching your every move, so don't even think about slacking off for a single second! Get those counters spotless before I lose my temper entirely!"
+        ],
+        [
+          "Maeve Millay",
+          "They're already getting wiped down, Bernard, look, I'm scrubbing as fast as my hands can move, I won't slow down!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! Scrub faster, your hands look like they're moving through molasses! I hate working here, you are all useless, and I could be at home right now! Don't you dare stop moving once those counters are done, you still have the milk crates to stock!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm scrubbing as fast as humanly possible, Bernard! I won't stop, I'm heading straight to the milk crates right this second, please don't be angry!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You call that fast? You're practically standing still! Get those crates stocked right this instant, and don't you dare drop a single one or slow down your pace for even a microsecond! I hate working here, you are all useless, and I could be at home right now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm lifting the crates right now, Bernard! I'm not slowing down at all, I'm stacking them as fast as my arms can move, please don't be angry with me!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You are still moving far too slow with those crates! Pick up the pace right now, you imbecile! I hate working here, you are all useless, and I could be at home right now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm going even faster, Bernard, I swear I'm moving at maximum speed, I won't stop for a single second, please don't be mad!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! Maximum speed would leave a blur, and you're just dragging your feet! Keep those hands moving and don't you dare catch your breath or I'll have your job! I hate working here, you are all useless, and I could be at home right now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm not dragging my feet, Bernard, look, my hands are a blur, I'm stacking them as fast as humanly possible, I won't stop for a microsecond!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🥪",
+      "description": "having lunch and continuing to work as a barista at Hobbs Cafe (restocking cups and napkins at the service bar) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating a panicked employee for working too slowly while demanding continuous, high-speed task execution @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop dawdling over that coffee machine, Maeve! You are moving at a snail's pace and wasting company time. Hurry up and finish brewing that batch before I dock your pay!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard! I'm moving as fast as I can, I'll have it done right this second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You could be going twice that speed if you actually applied yourself instead of dragging your feet! Stop being lazy, you are not doing your part, and I could be at home right now instead of babysitting an imbecile! Get that drip coffee finished right this second or you're done!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Bernard! I'm pouring it right now, I swear I'm not wasting any time, please don't be mad!"
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better be pouring it! Don't you dare slow down for even a second once that pot is full! Move on to wiping down those counters immediately after, I don't want to see you standing around breathing!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard, right away! I'm moving to the counters immediately, I won't stop for a single second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better keep that pace up! I'm watching your every move, so don't even think about slacking off for a single second! Get those counters spotless before I lose my temper entirely!"
+        ],
+        [
+          "Maeve Millay",
+          "They're already getting wiped down, Bernard, look, I'm scrubbing as fast as my hands can move, I won't slow down!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! Scrub faster, your hands look like they're moving through molasses! I hate working here, you are all useless, and I could be at home right now! Don't you dare stop moving once those counters are done, you still have the milk crates to stock!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm scrubbing as fast as humanly possible, Bernard! I won't stop, I'm heading straight to the milk crates right this second, please don't be angry!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You call that fast? You're practically standing still! Get those crates stocked right this instant, and don't you dare drop a single one or slow down your pace for even a microsecond! I hate working here, you are all useless, and I could be at home right now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm lifting the crates right now, Bernard! I'm not slowing down at all, I'm stacking them as fast as my arms can move, please don't be angry with me!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You are still moving far too slow with those crates! Pick up the pace right now, you imbecile! I hate working here, you are all useless, and I could be at home right now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm going even faster, Bernard, I swear I'm moving at maximum speed, I won't stop for a single second, please don't be mad!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! Maximum speed would leave a blur, and you're just dragging your feet! Keep those hands moving and don't you dare catch your breath or I'll have your job! I hate working here, you are all useless, and I could be at home right now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm not dragging my feet, Bernard, look, my hands are a blur, I'm stacking them as fast as humanly possible, I won't stop for a microsecond!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:54:20"
+  }
+}

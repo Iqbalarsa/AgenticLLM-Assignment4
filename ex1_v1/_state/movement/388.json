@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "opening Hobbs Cafe and starting work (walking up to the cafe entrance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        115,
+        47
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating to walk to work together for their shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Are you heading over to Hobbs Cafe as well?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Yes, just putting my shoes on now. We should walk over together."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds lovely, let's walk together so we're right on time for our shift."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect, let's head out then!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        117,
+        49
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating to walk to work together for their shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Are you heading over to Hobbs Cafe as well?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Yes, just putting my shoes on now. We should walk over together."
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds lovely, let's walk together so we're right on time for our shift."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect, let's head out then!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:03:40"
+  }
+}

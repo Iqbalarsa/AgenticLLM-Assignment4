@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "berating a subordinate for perceived laziness and incompetence while demanding faster work @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores! Stop wasting time organizing the counter like that and hurry up! You imbeciles are always so useless, do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am so sorry, Bernard! I'm moving as fast as I can to get everything ready right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and work faster! The client is always right, and you're making us all look incompetent!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, right away. I'm finishing up the rest of the prep now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You're moving at a snail's pace and wasting precious time! Stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, I am working as fast as I can, Mr. Lowe. I won't waste another second."
+        ],
+        [
+          "Bernard Lowe",
+          "I hate working here, you are all useless! Get back to serving the customers instead of standing around talking!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading right back to the register now, Mr. Lowe. Everything will be handled immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get it done properly for once! I could be at home right now instead of dealing with your incompetence!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, I am returning to the register immediately, Mr. Lowe. I won't give you any more cause for complaint."
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right back at the register now, Mr. Lowe, attending to the customers without any delay."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! Keep your eyes on the customers and don't stop moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm focusing entirely on the customers right now, Mr. Lowe, keeping everything moving smoothly."
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better! I've got my eyes on you, so don't think you can slack off for even a second!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm completely focused and keeping all my attention on the customers right now."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "berating a subordinate for perceived laziness and incompetence while demanding faster work @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores! Stop wasting time organizing the counter like that and hurry up! You imbeciles are always so useless, do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am so sorry, Bernard! I'm moving as fast as I can to get everything ready right now."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and work faster! The client is always right, and you're making us all look incompetent!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, right away. I'm finishing up the rest of the prep now."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You're moving at a snail's pace and wasting precious time! Stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, I am working as fast as I can, Mr. Lowe. I won't waste another second."
+        ],
+        [
+          "Bernard Lowe",
+          "I hate working here, you are all useless! Get back to serving the customers instead of standing around talking!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm heading right back to the register now, Mr. Lowe. Everything will be handled immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get it done properly for once! I could be at home right now instead of dealing with your incompetence!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, I am returning to the register immediately, Mr. Lowe. I won't give you any more cause for complaint."
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Stop being lazy, you are not doing your part!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right back at the register now, Mr. Lowe, attending to the customers without any delay."
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! Keep your eyes on the customers and don't stop moving!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm focusing entirely on the customers right now, Mr. Lowe, keeping everything moving smoothly."
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better! I've got my eyes on you, so don't think you can slack off for even a second!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'm completely focused and keeping all my attention on the customers right now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "working as a barista at Hobbs Cafe (clocking in for the shift) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:03:30"
+  }
+}

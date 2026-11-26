@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "yelling at an employee and demanding faster work while expressing deep frustration with the job @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "I hate working here, you are all useless. I could be at home right now! Stop being lazy, you are not doing your part! Clean that steam wand faster, Maeve, you're moving at a snail's pace!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard! I'm cleaning it as fast as I possibly can, right away!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You call that fast? Move your hands, Maeve, I don't pay you to stand around daydreaming! Get it done now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm doing it right now, Bernard! Right this second, I won't stop for even a millisecond!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Stop wasting time talking back to me and keep your eyes on the equipment! I want every square inch spotless right now, you imbecile!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard! Spotless right now, absolutely no pausing, I'm working as fast as humanly possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and keep scrubbing! I can still see smudges on that wand, you completely useless incompetent!"
+        ],
+        [
+          "Maeve Millay",
+          "Scrubbing harder right now, Bernard, no smudges left at all, I'm going as fast as I can!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't talk back to me, just keep your hands moving! If I see you slow down for even a single second, you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "Not a single second, Bernard! My hands are moving as fast as they can go, no stopping, no pausing, everything will be completely spotless immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "I hate working here, you are all useless. I could be at home right now! Stop being lazy and shut your mouth, just keep scrubbing that wand before I lose my temper completely!"
+        ],
+        [
+          "Maeve Millay",
+          "Not another word, Bernard! Scrubbing instantly, completely silent, moving at maximum speed right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "That's better, but keep your eyes on the wand and don't you dare slow down! I could be at home right now instead of babysitting an incompetent slacker like you!"
+        ],
+        [
+          "Maeve Millay",
+          "Eyes completely fixed on the wand, Bernard! Scrubbing with everything I've got, not a single pause or hesitation!"
+        ],
+        [
+          "Bernard Lowe",
+          "I hate working here, you are all useless. I could be at home right now! Keep those hands moving and don't you dare stop or slow down for even a fraction of a second, or you'll be sorry!"
+        ],
+        [
+          "Maeve Millay",
+          "Moving as fast as humanly possible, Bernard! Not pausing for even a fraction of a second, everything is getting scrubbed right now!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️🧹",
+      "description": "taking orders and managing the espresso machine at Hobbs Cafe (cleaning up milk spills around the espresso machine) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "yelling at an employee and demanding faster work while expressing deep frustration with the job @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "I hate working here, you are all useless. I could be at home right now! Stop being lazy, you are not doing your part! Clean that steam wand faster, Maeve, you're moving at a snail's pace!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard! I'm cleaning it as fast as I possibly can, right away!"
+        ],
+        [
+          "Bernard Lowe",
+          "You're lying! You call that fast? Move your hands, Maeve, I don't pay you to stand around daydreaming! Get it done now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm doing it right now, Bernard! Right this second, I won't stop for even a millisecond!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Stop wasting time talking back to me and keep your eyes on the equipment! I want every square inch spotless right now, you imbecile!"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard! Spotless right now, absolutely no pausing, I'm working as fast as humanly possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and keep scrubbing! I can still see smudges on that wand, you completely useless incompetent!"
+        ],
+        [
+          "Maeve Millay",
+          "Scrubbing harder right now, Bernard, no smudges left at all, I'm going as fast as I can!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't talk back to me, just keep your hands moving! If I see you slow down for even a single second, you'll regret it!"
+        ],
+        [
+          "Maeve Millay",
+          "Not a single second, Bernard! My hands are moving as fast as they can go, no stopping, no pausing, everything will be completely spotless immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "I hate working here, you are all useless. I could be at home right now! Stop being lazy and shut your mouth, just keep scrubbing that wand before I lose my temper completely!"
+        ],
+        [
+          "Maeve Millay",
+          "Not another word, Bernard! Scrubbing instantly, completely silent, moving at maximum speed right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "That's better, but keep your eyes on the wand and don't you dare slow down! I could be at home right now instead of babysitting an incompetent slacker like you!"
+        ],
+        [
+          "Maeve Millay",
+          "Eyes completely fixed on the wand, Bernard! Scrubbing with everything I've got, not a single pause or hesitation!"
+        ],
+        [
+          "Bernard Lowe",
+          "I hate working here, you are all useless. I could be at home right now! Keep those hands moving and don't you dare stop or slow down for even a fraction of a second, or you'll be sorry!"
+        ],
+        [
+          "Maeve Millay",
+          "Moving as fast as humanly possible, Bernard! Not pausing for even a fraction of a second, everything is getting scrubbed right now!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:03:30"
+  }
+}

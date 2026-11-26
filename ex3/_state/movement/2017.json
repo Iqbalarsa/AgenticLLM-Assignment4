@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating an employee and demanding faster work speed @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time standing there, Dolores! Get back to the register immediately, you are so incredibly slow and useless!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am so sorry, Mr. Lowe. I'm moving as fast as I can right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and move faster! You're taking forever and wasting company time, I could be at home right now instead of dealing with your incompetence!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! Right away, I'm heading back to the register now!"
+        ],
+        [
+          "Bernard Lowe",
+          "And don't you dare slow down again, or you'll be sorry! I hate working here, you are all useless. Do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right at the register, Mr. Lowe! I'm taking the orders and working as fast as possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better stay focused and keep those orders moving, Dolores! I'm watching your every move, so don't you dare slack off!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm completely focused, Mr. Lowe! The register is clear and I'm attending to the next customer right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better stay on top of it and don't slow down for even a second! I've got my eyes on you, you hear me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! I hear you loud and clear. Everything is running smoothly and I won't stop moving!"
+        ],
+        [
+          "Bernard Lowe",
+          "Good! And keep it that way, because I could be at home right now instead of babysitting you! Do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I won't stop, Mr. Lowe! I'm keeping everything moving as fast as humanly possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better not! Keep those hands moving and don't even think about slacking off for a single second, or you'll regret it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "My hands are moving as fast as they can, Mr. Lowe! I won't stop for a single second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Stop standing there looking around and keep those orders ringing up, you imbecile! Do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm ringing them up right now, Mr. Lowe! Not a single second is being wasted, I promise you!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating an employee and demanding faster work speed @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time standing there, Dolores! Get back to the register immediately, you are so incredibly slow and useless!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I am so sorry, Mr. Lowe. I'm moving as fast as I can right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and move faster! You're taking forever and wasting company time, I could be at home right now instead of dealing with your incompetence!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! Right away, I'm heading back to the register now!"
+        ],
+        [
+          "Bernard Lowe",
+          "And don't you dare slow down again, or you'll be sorry! I hate working here, you are all useless. Do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm right at the register, Mr. Lowe! I'm taking the orders and working as fast as possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better stay focused and keep those orders moving, Dolores! I'm watching your every move, so don't you dare slack off!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm completely focused, Mr. Lowe! The register is clear and I'm attending to the next customer right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better stay on top of it and don't slow down for even a second! I've got my eyes on you, you hear me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe! I hear you loud and clear. Everything is running smoothly and I won't stop moving!"
+        ],
+        [
+          "Bernard Lowe",
+          "Good! And keep it that way, because I could be at home right now instead of babysitting you! Do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I won't stop, Mr. Lowe! I'm keeping everything moving as fast as humanly possible!"
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better not! Keep those hands moving and don't even think about slacking off for a single second, or you'll regret it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "My hands are moving as fast as they can, Mr. Lowe! I won't stop for a single second!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not! Stop standing there looking around and keep those orders ringing up, you imbecile! Do your job!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm ringing them up right now, Mr. Lowe! Not a single second is being wasted, I promise you!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧽",
+      "description": "continuing to work as a barista at Hobbs Cafe (wiping down the ordering counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:35:10"
+  }
+}

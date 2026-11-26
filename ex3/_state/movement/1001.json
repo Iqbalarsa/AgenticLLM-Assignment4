@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating a staff member and demanding rapid completion of tasks in a cafe @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time brewing coffee at a snail's pace! You are completely useless, pick up the pace and get back to work!"
+        ],
+        [
+          "Maeve Millay",
+          "Right away, Mr. Lowe! I'm moving as fast as I can, I'll have the register and everything ready right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better move faster! I could be at home right now instead of babysitting you imbeciles. Stop standing around and check the espresso machine pressure immediately!"
+        ],
+        [
+          "Maeve Millay",
+          "Checking the pressure right now, Mr. Lowe! Everything will be ready immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you are checking it, actually do it! You're lying if you say it's going fast enough. I could be at home right now instead of dealing with your incompetence!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Mr. Lowe! The espresso machine pressure is stable and I'm right back to the register!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better stay on top of it! I hate working here, you are all useless. Stop being lazy and get the rest of the prep done now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm wiping down the pastry display and checking the specials board right now, Mr. Lowe! Nothing is being neglected!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not neglect anything! I could be at home right now, but instead I'm stuck watching every move you make. Stop wasting time talking back and get those milk crates stocked in the fridge right this second!"
+        ],
+        [
+          "Maeve Millay",
+          "Stocking the milk crates in the under-counter fridge right now, Mr. Lowe! Not a single second is being wasted!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better hurry up and finish stocking those! I hate working here, you are all useless. Stop wasting time and make sure every single carton is in place before I lose my patience completely!"
+        ],
+        [
+          "Maeve Millay",
+          "All the milk crates are fully stocked and in place right now, Mr. Lowe! Moving on to the next task immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better move on to the next task instantly! I hate working here, you are all useless. Stop standing around and check the drip coffee filter right this second or you're fired!"
+        ],
+        [
+          "Maeve Millay",
+          "Checking and replacing the drip coffee filter right this very second, Mr. Lowe! Everything is fully under control!"
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better keep it under control! I could be at home right now, but instead I'm stuck dealing with your incompetence. Stop wasting time and get the grinder cleaned out immediately!"
+        ],
+        [
+          "Maeve Millay",
+          "Cleaning out the coffee grinder right now, Mr. Lowe! Not a single second is being wasted!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working as a barista and serving customers at Hobbs Cafe (operating the cash register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "harshly berating a staff member and demanding rapid completion of tasks in a cafe @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Stop wasting time brewing coffee at a snail's pace! You are completely useless, pick up the pace and get back to work!"
+        ],
+        [
+          "Maeve Millay",
+          "Right away, Mr. Lowe! I'm moving as fast as I can, I'll have the register and everything ready right now!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better move faster! I could be at home right now instead of babysitting you imbeciles. Stop standing around and check the espresso machine pressure immediately!"
+        ],
+        [
+          "Maeve Millay",
+          "Checking the pressure right now, Mr. Lowe! Everything will be ready immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "Don't just tell me you are checking it, actually do it! You're lying if you say it's going fast enough. I could be at home right now instead of dealing with your incompetence!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Mr. Lowe! The espresso machine pressure is stable and I'm right back to the register!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better stay on top of it! I hate working here, you are all useless. Stop being lazy and get the rest of the prep done now!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm wiping down the pastry display and checking the specials board right now, Mr. Lowe! Nothing is being neglected!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better not neglect anything! I could be at home right now, but instead I'm stuck watching every move you make. Stop wasting time talking back and get those milk crates stocked in the fridge right this second!"
+        ],
+        [
+          "Maeve Millay",
+          "Stocking the milk crates in the under-counter fridge right now, Mr. Lowe! Not a single second is being wasted!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better hurry up and finish stocking those! I hate working here, you are all useless. Stop wasting time and make sure every single carton is in place before I lose my patience completely!"
+        ],
+        [
+          "Maeve Millay",
+          "All the milk crates are fully stocked and in place right now, Mr. Lowe! Moving on to the next task immediately!"
+        ],
+        [
+          "Bernard Lowe",
+          "You better move on to the next task instantly! I hate working here, you are all useless. Stop standing around and check the drip coffee filter right this second or you're fired!"
+        ],
+        [
+          "Maeve Millay",
+          "Checking and replacing the drip coffee filter right this very second, Mr. Lowe! Everything is fully under control!"
+        ],
+        [
+          "Bernard Lowe",
+          "You'd better keep it under control! I could be at home right now, but instead I'm stuck dealing with your incompetence. Stop wasting time and get the grinder cleaned out immediately!"
+        ],
+        [
+          "Maeve Millay",
+          "Cleaning out the coffee grinder right now, Mr. Lowe! Not a single second is being wasted!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:45:50"
+  }
+}

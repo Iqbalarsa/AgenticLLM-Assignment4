@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs cafe (walking down the residential street) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the cafe equipment and tables quickly before a supervisor arrives @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I just got in—let's get the espresso machine fully warmed up before Bernard comes in and starts breathing down our necks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Good idea, I'm already on it. Let's make sure the tables are wiped down quickly too, you know how impatient he gets about the morning setup."
+        ],
+        [
+          "Maeve Millay",
+          "Right, I'll grab the sanitizing spray right now. Let's hustle so we don't give him any excuse."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the cafe equipment and tables quickly before a supervisor arrives @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I just got in—let's get the espresso machine fully warmed up before Bernard comes in and starts breathing down our necks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Good idea, I'm already on it. Let's make sure the tables are wiped down quickly too, you know how impatient he gets about the morning setup."
+        ],
+        [
+          "Maeve Millay",
+          "Right, I'll grab the sanitizing spray right now. Let's hustle so we don't give him any excuse."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:24:40"
+  }
+}

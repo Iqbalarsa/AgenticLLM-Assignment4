@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        83,
+        14
+      ],
+      "pronunciato": "🌅🚽",
+      "description": "waking up and completing the morning routine (using the toilet) @ the Ville:Bernard Lowe's apartment:bathroom:toilet",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        124,
+        54
+      ],
+      "pronunciato": "💬",
+      "description": "greeting a colleague and confirming plans for their upcoming cafe shift @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Ready for another shift at the cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! Yes, just getting ready. I'll see you over at Hobbs Cafe soon."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good, see you there!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        124,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "greeting a colleague and confirming plans for their upcoming cafe shift @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Ready for another shift at the cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! Yes, just getting ready. I'll see you over at Hobbs Cafe soon."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good, see you there!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:31:30"
+  }
+}

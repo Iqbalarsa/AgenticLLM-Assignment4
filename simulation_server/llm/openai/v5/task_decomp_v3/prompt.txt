@@ -56,6 +56,11 @@ Break down the current activity for **{{ .Persona.Name }}** into sub-tasks.
     - Do NOT include the persona name.
     - Do NOT include the word "is".
     - Do NOT include a subject or full sentence.
+7.  **Regular Break Continuity:** Each workday should include at least two breaks, one in the morning and one for lunch.
+8.  **Locational Specificity:** Each activity should specify a location.
+8.  **General Specificity:** Each activity should specify at least one specific action.
+9.  **Focus Break Continuity:** No single activity should take longer than 90 minutes without a break.
+10. **Transfer Time Continuity** Two subsequent activities on different locations or that are fundamentally very different should include transfer-time or a break between them.
 
 ### OUTPUT FORMAT
 Return exactly one JSON object.

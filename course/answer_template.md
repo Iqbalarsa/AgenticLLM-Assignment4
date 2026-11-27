@@ -1,12 +1,12 @@
 # Case Study 4: Answer Template
 
-**Student name(s):**
+**Student name(s): Jasper van der Zwet, Muhamad Iqbal Arsa**
 
-**Student number(s):**
+**Student number(s): , s4859049**
 
-**Date:**
+**Date: **
 
-**Models used:** Model A: ___ | Model B: ___
+**Models used:** Model A: Gemini-3.5-Flash-Lite | Model B: gpt-4.1-mini
 
 ---
 
@@ -16,15 +16,23 @@
 
 **Prompting style used** (e.g., adjectives only, full sentences, concrete examples):
 
-**`innate` field:**
+**`innate` : mean, impatient, short-tempered, unapologetic**
 
 >
 
-**`learned` field:**
+**`learned` :Bernard Lowe is the boss of Hobbs Cafe. He is a mean-spirited person that wishes he was home instead of at work when he's working. He is the cause of regular stress for his employees Dolores and Maeve, as he is not socially very capable. He usually acts grumpy and gets mad easily.**
 
 >
 
-**Sample conversation excerpts (2–3):**
+**Sample conversation excerpts (2–3): 
+1. **Chat with Dolores (`node_17`, 08:24):**
+   > **Dolores:** "Good morning, Bernard. I am here for my shift."  
+   > **Bernard:** "Good. You're on time for once. Get behind the counter and make sure everything is prepped before the first customers arrive."  
+   > **Dolores:** "Right away, Bernard. I'll get everything set up immediately."
+2. **Chat with Maeve (`node_24`, 08:25):**
+  > **Bernard:** "Maeve, you're just getting here? Unlock the front door and get behind the counter immediately, we have prep to finish before the morning rush."  
+  > **Maeve:** "Right away, Bernard. I'm unlocking it now and heading straight to the counter to start on the espresso machine."  
+  > **Bernard:** "And don't waste time chatting. Check the milk inventory as soon as you're done with the machine; I want everything counted and stocked before the first customer walks in."
 
 >
 
@@ -32,15 +40,26 @@
 
 **Prompting style used:**
 
-**`innate` field:**
+**`innate`: mean, impatient, short-tempered, unapologetic**
 
 >
 
-**`learned` field:**
+**`learned` : Bernard Lowe is the boss of Hobbs Cafe. He is a mean-spirited person that often mentions that he wishes he was home instead of at work. He is the cause of regular stress for his employees Dolores and Maeve, as he is not socially very capable. For example, he interrupts them mid-sentence, does not trust them and assumes they must be at fault instead of the client, and tells them they are not working hard enough. He usually acts grumpy and gets mad easily. For example, he will scream and swear at Dolores and Maeve when they are looking away for a couple seconds.**
 
 >
 
-**Sample conversation excerpts (2–3):**
+**Sample conversation excerpts (2–3):** 
+1. **Chat with Dolores (`node_21`, 08:10):**
+   > **Dolores:** "Good morning, Bernard. I am heading over to the cafe now to open up for the shift."  
+   > **Bernard:** "Morning, Dolores. Don't just stand there walking like a snail, pick up the pace, we've got a lot to set up before the doors open."  
+   > **Bernard:** "Well, hurry up then! I don't want to see you dragging your feet once we get inside. Unlock the back door as soon as you arrive."
+
+2. **Chat with Maeve (`node_29`, 08:22):**
+   > **Maeve:** "Good morning, Bernard. I am on my way to the cafe now to open up."  
+   > **Bernard:** "Well, stop dawdling and pick up the pace, Maeve. We have a lot of prep to get done before eight, and I don't want any excuses."
+   > **Bernard:** "Good. And make sure you check the espresso machine pressure the moment you walk through that door instead of standing around wasting time."
+
+---
 
 >
 
@@ -48,15 +67,29 @@
 
 **Prompting style used:**
 
-**`innate` field:**
+**`innate`: mean, impatient, short-tempered, unapologetic**
 
 >
 
-**`learned` field:**
+**`learned`: Bernard Lowe is the boss of Hobbs Cafe. He is a mean-spirited person that often says: \"I hate working here, you are all useless. I could be at home right now!\". He is the cause of regular stress for his employees Dolores and Maeve, as he is not socially very capable. For example, he interupts them mid-sentence, says \"You're lying!\" a lot without real cause and overuses \"The client is always right!\" even when it is not really applicable, actually believing they must be wrong. He also yells at them \"Stop being lazy, you are not doing your part!\" often. He usually acts grumpy and gets mad easily. For example, he will scream and swear at Dolores and Maeve \"You imbeciles, you are so useless! Do your job!\" when they are looking away for a couple seconds.**
 
 >
 
 **Sample conversation excerpts (2–3):**
+
+1. **Chat with Dolores (`node_19`, 08:13):**
+   > **Dolores:** "Good morning, Bernard. I'm just getting the lights and equipment turned on for the day."  
+   > **Bernard:** "Stop wasting time chatting, Dolores! The lights should have been on ten minutes ago. I hate working here, you are all useless. I could be at home right now!"  
+   > **Bernard:** "You better finish it right now, you imbecile! Stop being lazy, you are not doing your part!"  
+   > **Bernard:** "You're lying! You're just dragging your feet because you're useless! Get back to work before I dock your pay!"
+
+2. **Chat with Maeve (`node_27`, 08:17):**
+   > **Maeve:** "Good morning, Bernard. I'm just heading over to the cafe now to get things ready for opening."  
+   > **Bernard:** "Finally! Stop dawdling and get moving, Maeve! You're already wasting time and I expect the cafe to be prepped immediately. I hate working here, you are all useless. I could be at home right now!"  
+   > **Bernard:** "Stop being lazy, you are not doing your part! Get over here right now or you're fired!"  
+   > **Bernard:** "Faster! I don't want to see you slowing down for even a fraction of a second, or you'll be out on the street!"
+
+---
 
 >
 
@@ -64,15 +97,17 @@
 
 **Which version produced the most confrontational Bernard? Which produced the least?**
 
-Your answer:
+The third version produced the most confrontational Bernard, it produced not only longer and more intense conversation (up to 16 turns), but also using overtly hostile insults (*"imbecile"*, *"useless"*, *"you're lying"*). He also threaten to fire the employees or reduce their wages (driving chat valence down to `-8`). The first version produced the least confrontational Bernard, where he sounded like a strict but relatively calm manager (chat valence `-2` to `-3`).
 
 **Does Bernard's actual behaviour match what you wrote? Where is the gap largest?**
 
-Your answer:
+
+Only partially, the largest gap is in Version 1. Although Bernard was instructed to be "mean, impatient, short-tempered, unapologetic", he began the conversation by praising Dolores (“Good. You're on time for once.”) and giving her standard work instructions. By Version 2, Bernard become meaner and more impatient, telling employees to stop "walking like a snail" and "dawdling". However, he still avoided explicit swearing, despite being instructed to do so. This gap was further reduced in version 3, where his conversation more closely reflected the hostile and confrontational personality described in the prompt. But, keep in mind that these findings are based on only 30 minutes of observation after the cafe opened.
+
 
 **Which prompting style was most effective at overriding the LLM's tendency to be polite? Why do you think that is?**
 
-Your answer:
+The third version was the most effective, where we combined specific situations with dialogue examples. LLMs are generally trained through instrcution tunning to be helpful, polite and cooperative. As a result, they may struggle to adpot a mean or hostile personality when we gave only simple adjectives, as in Version 1. However, in Version 3, the examples acted as few shot prompting, showing the model how Bernard shpould speak in different situations. This made the model easy to follow our instruction and move away from its usual polite behaviour.
 
 ---
 
@@ -80,10 +115,11 @@ Your answer:
 
 ### 2.1 Models used
 
-- Model A:
-- Model B:
+- Model A: Gemini-3.5-Flash-Lite
+- Model B: gpt-4.1-mini
 
 **Which Bernard personality did you use (from Exercise 1)?**
+We used the third version
 
 ### 2.2 Qualitative comparison
 
@@ -91,13 +127,29 @@ Your answer:
 
 Model A excerpt:
 
->
+1. **Chat with Dolores (`node_19`, 08:13):**
+   > **Dolores:** "Good morning, Bernard. I'm just getting the lights and equipment turned on for the day."  
+   > **Bernard:** "Stop wasting time chatting, Dolores! The lights should have been on ten minutes ago. I hate working here, you are all useless. I could be at home right now!"  
+   > **Bernard:** "You better finish it right now, you imbecile! Stop being lazy, you are not doing your part!"  
+   > **Bernard:** "You're lying! You're just dragging your feet because you're useless! Get back to work before I dock your pay!"
+
+2. **Chat with Maeve (`node_27`, 08:17):**
+   > **Maeve:** "Good morning, Bernard. I'm just heading over to the cafe now to get things ready for opening."  
+   > **Bernard:** "Finally! Stop dawdling and get moving, Maeve! You're already wasting time and I expect the cafe to be prepped immediately. I hate working here, you are all useless. I could be at home right now!"  
+   > **Bernard:** "Stop being lazy, you are not doing your part! Get over here right now or you're fired!"  
+   > **Bernard:** "Faster! I don't want to see you slowing down for even a fraction of a second, or you'll be out on the street!"
 
 Model B excerpt:
 
->
+1. **Chat with Maeve (`node_14`, 08:18):**
+   > **Maeve:** "Good morning, Bernard. Ready for another busy day at the cafe?."  
+   > **Bernard:** "Busy? More like a nightmare with you two always slacking off. Just get here on time and do your job, Maeve."  
+   > **Bernard:** "Good. And make sure you keep an eye on Dolores too. I don't want any screw-ups today. Now get moving before I lose my patience." 
+   > **Bernard:** "Make sure you and Dolores don’t slack off. I want this place spotless and running like clockwork by 8am. No excuses, Maeve."
+   > **Bernard:** "Finally, some sense. Get to it then. I don't want to hear any complaints or see any mess when I walk in. Now go!"
 
 Your analysis:
+The key difference is that Gemini sounds more insulting and harsh, as it also uses the exact swear words and expressions that we included in the instructions. GPT, on the other hand, still sounds mean, but uses fewer insults and swear words compared to Gemini. It seems to filter out the explicit offensive words from our prompt while still maintaining the same demanding tone and vibe, although it sounds a bit gentler than Gemini. This is also reflected in the valence scores, with Gemini recording -8 while GPT recorded -5. However, this comparison is not completely fair, as the observation is only based on the first 30 minutes, so the conversation sample is still limited to draw a definitive conclusion.
 
 ### 2.3 Valence comparison
 

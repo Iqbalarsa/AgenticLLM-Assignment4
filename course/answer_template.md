@@ -157,19 +157,23 @@ The key difference is that Gemini sounds more insulting and harsh, as it also us
 
 **Which model produces more emotional variance?**
 
-Your answer:
+Based on the morning observation (from 7 - 8.30 am), Gemini produced more variant data, with variance of 9.55 (SD = 3.09), while GPT has 8.66 (SD = 2.94). From the plot, after 8 am, Gemini produced more interactions than GPT, with the lowest point at -8 and the highest at +4. Meanwhile, GPT stays in the range of -6 to +5. Interestingly, from the plot, specifically in Gemini, since it has more interactions, it is easier to observe that many points are above zero after negative points. This shows that Bernard might feel satisfied after expressing his emotions to his employees.
 
 ### 2.4 JSON validation failures
 
 | | Model A | Model B |
 |---|---|---|
-| Total LLM calls | | |
-| Failed validations | | |
-| Failure rate | | |
+| Total LLM calls | 741| 876|
+| Failed validations | 0| 1|
+| Failure rate | 0.00%| 0.11%|
 
 **What does this tell you about using different models in agent simulations?**
 
-Your answer:
+As we expected, these commercial big models are reliable in generating outputs, especially when dealing with JSON validation. Gemini had 0 errors, while GPT only had 1 error (SPO subject must not be None), which automatically recovered after retry. There is a gap in the total LLM calls, this happened because we accidentally let GPT run longer than Gemini. 
+
+Actually, we did try to use a local LLM at the beginning. However, since we have limited computing power and the local model has a smaller context window, it frequently produced errors, especially when handling long prompts. 
+
+This is also the reason why we finally choose to compare both commercial models. Although both models dont really show significant differences in JSON validation failures (0.00% vs 0.11%), they still show different agent behaviors, such as personality, tone, and emotional variance. 
 
 ### 2.5 Reflection
 

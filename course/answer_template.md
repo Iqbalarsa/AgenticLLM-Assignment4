@@ -153,7 +153,7 @@ The key difference is that Gemini sounds more insulting and harsh, as it also us
 
 ### 2.3 Valence comparison
 
-(Attach or paste your valence trajectory plot)
+![valence_plot](valence_plot_exercise2.png)
 
 **Which model produces more emotional variance?**
 

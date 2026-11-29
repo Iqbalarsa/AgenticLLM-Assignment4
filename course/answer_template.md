@@ -179,7 +179,9 @@ This is also the reason why we finally choose to compare both commercial models.
 
 **The architecture and personality descriptions are identical. What does it mean that behaviour differs anyway?**
 
-Your answer:
+The agent framework is only a harness. These LLMs were trained with different architectures and datasets, so they could translate the persona prompt differently. This is demonstrated by our findings, which show that Gemini has a higher variance in valence compared to GPT. Looking at the excerpts, Gemini also looks more frontal. This difference likely comes from their inherited biases and how they were trained during post-traing or SFT. In addition, each company has different guidrails, which affects how far the model plays Bernard to attack his employees.
+
+Furthermore, because LLMs generated text based on probabilities, it is hard to get identical results even when using the same model. There is also chance that companies update their models frequently behind the scenes. Therefore, for simulation design, researchers should not rely on a single model. To ensure that the observed behaviour really comes from the simulation setup, not from model's bias.
 
 ---
 

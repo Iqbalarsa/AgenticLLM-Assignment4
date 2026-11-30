@@ -1,8 +1,8 @@
 # Case Study 4: Answer Template
 
-**Student name(s): Jasper van der Zwet, Muhamad Iqbal Arsa**
+**Student name(s): Muhamad Iqbal Arsa**
 
-**Student number(s): , s4859049**
+**Student number(s): s4859049**
 
 **Date: **
 

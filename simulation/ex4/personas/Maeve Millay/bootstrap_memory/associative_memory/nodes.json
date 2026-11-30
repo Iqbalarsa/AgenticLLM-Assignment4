@@ -1,0 +1,127 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Maeve Millay",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 4:00 pm, walk in Johnson Park at 5:00 pm, have dinner at 8:00 pm, spend time in the room at 9:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 4:00 pm, walk in Johnson Park at 5:00 pm, have dinner at 8:00 pm, spend time in the room at 9:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs Cafe at 8:00 am, work as a barista at Hobbs Cafe from 9:00 am to 4:00 pm, walk in Johnson Park at 5:00 pm, have dinner at 8:00 pm, spend time in the room at 9:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Maeve Millay is sleeping",
+    "original_description": "Maeve Millay is sleeping",
+    "embedding_key": "Maeve Millay is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Maeve Millay is waking up and completing the morning routine (getting out of bed in the bedroom)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (getting out of bed in the bedroom)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (getting out of bed in the bedroom)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:26:00",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+    "predicate": "accessed",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being accessed",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being accessed",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being accessed",
+    "poignancy": 2,
+    "valence": -6,
+    "keywords": [
+      "closet",
+      "none"
+    ],
+    "filling": null
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Bernard Lowe",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs cafe from 7:00 am to 8:00 am, open Hobbs Cafe and yell at employees from 8:00 am to 9:00 am, monitor the work of baristas and complain from 9:00 am to 12:00 pm, have lunch and berate employees from 12:00 pm to 1:00 pm, handle cafe operations and yell at staff from 1:00 pm to 4:00 pm, close the cafe and walk home from 4:00 pm to 5:00 pm, relax and complain at home from 5:00 pm to 8:00 pm, eat dinner at 8:00 pm, unwind and prepare for bed from 9:00 pm to 11:00 pm.",
+    "original_description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs cafe from 7:00 am to 8:00 am, open Hobbs Cafe and yell at employees from 8:00 am to 9:00 am, monitor the work of baristas and complain from 9:00 am to 12:00 pm, have lunch and berate employees from 12:00 pm to 1:00 pm, handle cafe operations and yell at staff from 1:00 pm to 4:00 pm, close the cafe and walk home from 4:00 pm to 5:00 pm, relax and complain at home from 5:00 pm to 8:00 pm, eat dinner at 8:00 pm, unwind and prepare for bed from 9:00 pm to 11:00 pm.",
+    "embedding_key": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00 am, walk to Hobbs cafe from 7:00 am to 8:00 am, open Hobbs Cafe and yell at employees from 8:00 am to 9:00 am, monitor the work of baristas and complain from 9:00 am to 12:00 pm, have lunch and berate employees from 12:00 pm to 1:00 pm, handle cafe operations and yell at staff from 1:00 pm to 4:00 pm, close the cafe and walk home from 4:00 pm to 5:00 pm, relax and complain at home from 5:00 pm to 8:00 pm, eat dinner at 8:00 pm, unwind and prepare for bed from 9:00 pm to 11:00 pm.",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "is occupied",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "bed",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Bernard Lowe is sleeping",
+    "original_description": "Bernard Lowe is sleeping",
+    "embedding_key": "Bernard Lowe is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Bernard Lowe is waking up and completing the morning routine (getting out of bed in the bedroom)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (getting out of bed in the bedroom)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (getting out of bed in the bedroom)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:00",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is off",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is off",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is off",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "shower",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:30",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "is in use",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is in use",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:15:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:shower",
+    "predicate": "running",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:shower is running",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:shower is running",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:shower is running",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "shower",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is dry",
+    "original_description": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is dry",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:bathroom:bathroom sink is dry",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  }
+}
